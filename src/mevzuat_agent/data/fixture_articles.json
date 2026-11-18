@@ -1,0 +1,886 @@
+{
+ "source": "mevzuat-rag GET /articles/{doc_id}/{article}; texts from mevzuat.gov.tr (data/raw)",
+ "articles": [
+  {
+   "doc_id": "6331",
+   "article": "4",
+   "key": "6331:4",
+   "law": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu",
+   "title": "İşverenin genel yükümlülüğü",
+   "heading": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu › İKİNCİ BÖLÜM – İşveren ile Çalışanların Görev, Yetki ve Yükümlülükleri › Madde 4 – İşverenin genel yükümlülüğü",
+   "citation": "6331 sayılı Kanun md. 4/1-4",
+   "paragraphs": [
+    {
+     "number": 1,
+     "text": "(1) İşveren, çalışanların işle ilgili sağlık ve güvenliğini sağlamakla yükümlü olup bu çerçevede;\na) Mesleki risklerin önlenmesi, eğitim ve bilgi verilmesi dâhil her türlü tedbirin alınması, organizasyonun yapılması, gerekli araç ve gereçlerin sağlanması, sağlık ve güvenlik tedbirlerinin değişen şartlara uygun hale getirilmesi ve mevcut durumun iyileştirilmesi için çalışmalar yapar.\nb) İşyerinde alınan iş sağlığı ve güvenliği tedbirlerine uyulup uyulmadığını izler, denetler ve uygunsuzlukların giderilmesini sağlar.\nc) Risk değerlendirmesi yapar veya yaptırır.\nç) Çalışana görev verirken, çalışanın sağlık ve güvenlik yönünden işe uygunluğunu göz önüne alır.\nd) Yeterli bilgi ve talimat verilenler dışındaki çalışanların hayati ve özel tehlike bulunan yerlere girmemesi için gerekli tedbirleri alır."
+    },
+    {
+     "number": 2,
+     "text": "(2) İşyeri dışındaki uzman kişi ve kuruluşlardan hizmet alınması, işverenin sorumluluklarını ortadan kaldırmaz."
+    },
+    {
+     "number": 3,
+     "text": "(3) Çalışanların iş sağlığı ve güvenliği alanındaki yükümlülükleri, işverenin sorumluluklarını etkilemez."
+    },
+    {
+     "number": 4,
+     "text": "(4) İşveren, iş sağlığı ve güvenliği tedbirlerinin maliyetini çalışanlara yansıtamaz."
+    }
+   ],
+   "text": "(1) İşveren, çalışanların işle ilgili sağlık ve güvenliğini sağlamakla yükümlü olup bu çerçevede;\na) Mesleki risklerin önlenmesi, eğitim ve bilgi verilmesi dâhil her türlü tedbirin alınması, organizasyonun yapılması, gerekli araç ve gereçlerin sağlanması, sağlık ve güvenlik tedbirlerinin değişen şartlara uygun hale getirilmesi ve mevcut durumun iyileştirilmesi için çalışmalar yapar.\nb) İşyerinde alınan iş sağlığı ve güvenliği tedbirlerine uyulup uyulmadığını izler, denetler ve uygunsuzlukların giderilmesini sağlar.\nc) Risk değerlendirmesi yapar veya yaptırır.\nç) Çalışana görev verirken, çalışanın sağlık ve güvenlik yönünden işe uygunluğunu göz önüne alır.\nd) Yeterli bilgi ve talimat verilenler dışındaki çalışanların hayati ve özel tehlike bulunan yerlere girmemesi için gerekli tedbirleri alır.\n(2) İşyeri dışındaki uzman kişi ve kuruluşlardan hizmet alınması, işverenin sorumluluklarını ortadan kaldırmaz.\n(3) Çalışanların iş sağlığı ve güvenliği alanındaki yükümlülükleri, işverenin sorumluluklarını etkilemez.\n(4) İşveren, iş sağlığı ve güvenliği tedbirlerinin maliyetini çalışanlara yansıtamaz.",
+   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6331&MevzuatTur=1&MevzuatTertip=5"
+  },
+  {
+   "doc_id": "6331",
+   "article": "6",
+   "key": "6331:6",
+   "law": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu",
+   "title": "İş sağlığı ve güvenliği hizmetleri",
+   "heading": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu › İKİNCİ BÖLÜM – İşveren ile Çalışanların Görev, Yetki ve Yükümlülükleri › Madde 6 – İş sağlığı ve güvenliği hizmetleri",
+   "citation": "6331 sayılı Kanun md. 6/1-5",
+   "paragraphs": [
+    {
+     "number": 1,
+     "text": "(1) Mesleki risklerin önlenmesi ve bu risklerden korunulmasına yönelik çalışmaları da kapsayacak, iş sağlığı ve güvenliği hizmetlerinin sunulması için işveren;\na) Çalışanları arasından iş güvenliği uzmanı, işyeri hekimi ve on ve daha fazla çalışanı olan çok tehlikeli sınıfta yer alan işyerlerinde diğer sağlık personeli görevlendirir. Çalışanları arasında belirlenen niteliklere sahip personel bulunmaması hâlinde, bu hizmetin tamamını veya bir kısmını ortak sağlık ve güvenlik birimlerinden veya ÇASMER’lerden hizmet alarak yerine getirebilir. Ancak belirlenen niteliklere ve gerekli belgeye sahip olması hâlinde, tehlike sınıfı ve çalışan sayısı dikkate alınarak, bu hizmetin yerine getirilmesini kendisi üstlenebilir. (Ek cümle: 10/9/2014-6552/16 md.) Belirlenen niteliklere ve gerekli belgeye sahip olmayan ancak 50’den az çalışanı bulunan ve az tehlikeli sınıfta yer alan işyeri işverenleri veya işveren vekili tarafından Bakanlıkça ilan edilen eğitimleri tamamlamak şartıyla işe giriş ve periyodik muayeneler ve tetkikler hariç iş sağlığı ve güvenliği hizmetlerini yürütebilirler.\nb) Görevlendirdikleri kişi veya hizmet aldığı kurum ve kuruluşların görevlerini yerine getirmeleri amacıyla araç, gereç, mekân ve zaman gibi gerekli bütün ihtiyaçlarını karşılar.\nc) İşyerinde sağlık ve güvenlik hizmetlerini yürütenler arasında iş birliği ve koordinasyonu sağlar.\nç) Görevlendirdikleri kişi veya hizmet aldığı kurum ve kuruluşlar tarafından iş sağlığı ve güvenliği ile ilgili mevzuata uygun olan ve yazılı olarak bildirilen tedbirleri yerine getirir.\nd) Çalışanların sağlık ve güvenliğini etkilediği bilinen veya etkilemesi muhtemel konular hakkında; görevlendirdikleri kişi veya hizmet aldığı kurum ve kuruluşları, başka işyerlerinden çalışmak üzere kendi işyerine gelen çalışanları ve bunların işverenlerini bilgilendirir."
+    },
+    {
+     "number": 2,
+     "text": "(2) 4/1/2002 tarihli ve 4734 sayılı Kamu İhale Kanunu kapsamındaki kamu kurum ve kuruluşları; iş sağlığı ve güvenliği hizmetlerini, Sağlık Bakanlığına ait döner sermayeli kuruluşlardan doğrudan alabileceği gibi 4734 sayılı Kanun hükümleri çerçevesinde de alabilir."
+    },
+    {
+     "number": 3,
+     "text": "(3) Tam süreli işyeri hekimi görevlendirilen işyerlerinde, diğer sağlık personeli görevlendirilmesi zorunlu değildir."
+    },
+    {
+     "number": 4,
+     "text": "(4) (Ek: 10/9/2014-6552/16 md.) Birinci fıkranın (a) bendine göre yapılacak görevlendirme süresinin belirlenmesinde 5/6/1986 tarihli ve 3308 sayılı Mesleki Eğitim Kanunu ile 4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanunu kapsamındaki öğrenci statüsünde olan çırak ve stajyerler, çalışan sayısının toplamına dâhil edilmez."
+    },
+    {
+     "number": 5,
+     "text": "(5) (Ek:9/1/2025-7538/19 md.) Bu maddenin uygulanmasına ilişkin usul ve esaslar Bakanlıkça belirlenir."
+    }
+   ],
+   "text": "(1) Mesleki risklerin önlenmesi ve bu risklerden korunulmasına yönelik çalışmaları da kapsayacak, iş sağlığı ve güvenliği hizmetlerinin sunulması için işveren;\na) Çalışanları arasından iş güvenliği uzmanı, işyeri hekimi ve on ve daha fazla çalışanı olan çok tehlikeli sınıfta yer alan işyerlerinde diğer sağlık personeli görevlendirir. Çalışanları arasında belirlenen niteliklere sahip personel bulunmaması hâlinde, bu hizmetin tamamını veya bir kısmını ortak sağlık ve güvenlik birimlerinden veya ÇASMER’lerden hizmet alarak yerine getirebilir. Ancak belirlenen niteliklere ve gerekli belgeye sahip olması hâlinde, tehlike sınıfı ve çalışan sayısı dikkate alınarak, bu hizmetin yerine getirilmesini kendisi üstlenebilir. (Ek cümle: 10/9/2014-6552/16 md.) Belirlenen niteliklere ve gerekli belgeye sahip olmayan ancak 50’den az çalışanı bulunan ve az tehlikeli sınıfta yer alan işyeri işverenleri veya işveren vekili tarafından Bakanlıkça ilan edilen eğitimleri tamamlamak şartıyla işe giriş ve periyodik muayeneler ve tetkikler hariç iş sağlığı ve güvenliği hizmetlerini yürütebilirler.\nb) Görevlendirdikleri kişi veya hizmet aldığı kurum ve kuruluşların görevlerini yerine getirmeleri amacıyla araç, gereç, mekân ve zaman gibi gerekli bütün ihtiyaçlarını karşılar.\nc) İşyerinde sağlık ve güvenlik hizmetlerini yürütenler arasında iş birliği ve koordinasyonu sağlar.\nç) Görevlendirdikleri kişi veya hizmet aldığı kurum ve kuruluşlar tarafından iş sağlığı ve güvenliği ile ilgili mevzuata uygun olan ve yazılı olarak bildirilen tedbirleri yerine getirir.\nd) Çalışanların sağlık ve güvenliğini etkilediği bilinen veya etkilemesi muhtemel konular hakkında; görevlendirdikleri kişi veya hizmet aldığı kurum ve kuruluşları, başka işyerlerinden çalışmak üzere kendi işyerine gelen çalışanları ve bunların işverenlerini bilgilendirir.\n(2) 4/1/2002 tarihli ve 4734 sayılı Kamu İhale Kanunu kapsamındaki kamu kurum ve kuruluşları; iş sağlığı ve güvenliği hizmetlerini, Sağlık Bakanlığına ait döner sermayeli kuruluşlardan doğrudan alabileceği gibi 4734 sayılı Kanun hükümleri çerçevesinde de alabilir.\n(3) Tam süreli işyeri hekimi görevlendirilen işyerlerinde, diğer sağlık personeli görevlendirilmesi zorunlu değildir.\n(4) (Ek: 10/9/2014-6552/16 md.) Birinci fıkranın (a) bendine göre yapılacak görevlendirme süresinin belirlenmesinde 5/6/1986 tarihli ve 3308 sayılı Mesleki Eğitim Kanunu ile 4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanunu kapsamındaki öğrenci statüsünde olan çırak ve stajyerler, çalışan sayısının toplamına dâhil edilmez.\n(5) (Ek:9/1/2025-7538/19 md.) Bu maddenin uygulanmasına ilişkin usul ve esaslar Bakanlıkça belirlenir.",
+   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6331&MevzuatTur=1&MevzuatTertip=5"
+  },
+  {
+   "doc_id": "6331",
+   "article": "10",
+   "key": "6331:10",
+   "law": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu",
+   "title": "Risk değerlendirmesi, kontrol, ölçüm ve araştırma",
+   "heading": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu › İKİNCİ BÖLÜM – İşveren ile Çalışanların Görev, Yetki ve Yükümlülükleri › Madde 10 – Risk değerlendirmesi, kontrol, ölçüm ve araştırma",
+   "citation": "6331 sayılı Kanun md. 10/1-4",
+   "paragraphs": [
+    {
+     "number": 1,
+     "text": "(1) İşveren, iş sağlığı ve güvenliği yönünden risk değerlendirmesi yapmak veya yaptırmakla yükümlüdür. Risk değerlendirmesi yapılırken aşağıdaki hususlar dikkate alınır:\na) Belirli risklerden etkilenecek çalışanların durumu.\nb) Kullanılacak iş ekipmanı ile kimyasal madde ve müstahzarların seçimi.\nc) İşyerinin tertip ve düzeni.\nç) Genç, yaşlı, engelli, gebe veya emziren çalışanlar gibi özel politika gerektiren gruplar ile kadın çalışanların durumu."
+    },
+    {
+     "number": 2,
+     "text": "(2) İşveren, yapılacak risk değerlendirmesi sonucu alınacak iş sağlığı ve güvenliği tedbirleri ile kullanılması gereken koruyucu donanım veya ekipmanı belirler."
+    },
+    {
+     "number": 3,
+     "text": "(3) İşyerinde uygulanacak iş sağlığı ve güvenliği tedbirleri, çalışma şekilleri ve üretim yöntemleri; çalışanların sağlık ve güvenlik yönünden korunma düzeyini yükseltecek ve işyerinin idari yapılanmasının her kademesinde uygulanabilir nitelikte olmalıdır."
+    },
+    {
+     "number": 4,
+     "text": "(4) İşveren, iş sağlığı ve güvenliği yönünden çalışma ortamına ve çalışanların bu ortamda maruz kaldığı risklerin belirlenmesine yönelik gerekli kontrol, ölçüm, inceleme ve araştırmaların yapılmasını sağlar."
+    }
+   ],
+   "text": "(1) İşveren, iş sağlığı ve güvenliği yönünden risk değerlendirmesi yapmak veya yaptırmakla yükümlüdür. Risk değerlendirmesi yapılırken aşağıdaki hususlar dikkate alınır:\na) Belirli risklerden etkilenecek çalışanların durumu.\nb) Kullanılacak iş ekipmanı ile kimyasal madde ve müstahzarların seçimi.\nc) İşyerinin tertip ve düzeni.\nç) Genç, yaşlı, engelli, gebe veya emziren çalışanlar gibi özel politika gerektiren gruplar ile kadın çalışanların durumu.\n(2) İşveren, yapılacak risk değerlendirmesi sonucu alınacak iş sağlığı ve güvenliği tedbirleri ile kullanılması gereken koruyucu donanım veya ekipmanı belirler.\n(3) İşyerinde uygulanacak iş sağlığı ve güvenliği tedbirleri, çalışma şekilleri ve üretim yöntemleri; çalışanların sağlık ve güvenlik yönünden korunma düzeyini yükseltecek ve işyerinin idari yapılanmasının her kademesinde uygulanabilir nitelikte olmalıdır.\n(4) İşveren, iş sağlığı ve güvenliği yönünden çalışma ortamına ve çalışanların bu ortamda maruz kaldığı risklerin belirlenmesine yönelik gerekli kontrol, ölçüm, inceleme ve araştırmaların yapılmasını sağlar.",
+   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6331&MevzuatTur=1&MevzuatTertip=5"
+  },
+  {
+   "doc_id": "6331",
+   "article": "11",
+   "key": "6331:11",
+   "law": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu",
+   "title": "Acil durum planları, yangınla mücadele ve ilk yardım",
+   "heading": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu › İKİNCİ BÖLÜM – İşveren ile Çalışanların Görev, Yetki ve Yükümlülükleri › Madde 11 – Acil durum planları, yangınla mücadele ve ilk yardım",
+   "citation": "6331 sayılı Kanun md. 11/1",
+   "paragraphs": [
+    {
+     "number": 1,
+     "text": "(1) İşveren;\na) Çalışma ortamı, kullanılan maddeler, iş ekipmanı ile çevre şartlarını dikkate alarak meydana gelebilecek acil durumları önceden değerlendirerek, çalışanları ve çalışma çevresini etkilemesi mümkün ve muhtemel acil durumları belirler ve bunların olumsuz etkilerini önleyici ve sınırlandırıcı tedbirleri alır.\nb) Acil durumların olumsuz etkilerinden korunmak üzere gerekli ölçüm ve değerlendirmeleri yapar, acil durum planlarını hazırlar.\nc) Acil durumlarla mücadele için işyerinin büyüklüğü ve taşıdığı özel tehlikeler, yapılan işin niteliği, çalışan sayısı ile işyerinde bulunan diğer kişileri dikkate alarak; önleme, koruma, tahliye, yangınla mücadele, ilk yardım ve benzeri konularda uygun donanıma sahip ve bu konularda eğitimli yeterli sayıda kişiyi görevlendirir, araç ve gereçleri sağlayarak eğitim ve tatbikatları yaptırır ve ekiplerin her zaman hazır bulunmalarını sağlar.\nç) Özellikle ilk yardım, acil tıbbi müdahale, kurtarma ve yangınla mücadele konularında, işyeri dışındaki kuruluşlarla irtibatı sağlayacak gerekli düzenlemeleri yapar."
+    }
+   ],
+   "text": "(1) İşveren;\na) Çalışma ortamı, kullanılan maddeler, iş ekipmanı ile çevre şartlarını dikkate alarak meydana gelebilecek acil durumları önceden değerlendirerek, çalışanları ve çalışma çevresini etkilemesi mümkün ve muhtemel acil durumları belirler ve bunların olumsuz etkilerini önleyici ve sınırlandırıcı tedbirleri alır.\nb) Acil durumların olumsuz etkilerinden korunmak üzere gerekli ölçüm ve değerlendirmeleri yapar, acil durum planlarını hazırlar.\nc) Acil durumlarla mücadele için işyerinin büyüklüğü ve taşıdığı özel tehlikeler, yapılan işin niteliği, çalışan sayısı ile işyerinde bulunan diğer kişileri dikkate alarak; önleme, koruma, tahliye, yangınla mücadele, ilk yardım ve benzeri konularda uygun donanıma sahip ve bu konularda eğitimli yeterli sayıda kişiyi görevlendirir, araç ve gereçleri sağlayarak eğitim ve tatbikatları yaptırır ve ekiplerin her zaman hazır bulunmalarını sağlar.\nç) Özellikle ilk yardım, acil tıbbi müdahale, kurtarma ve yangınla mücadele konularında, işyeri dışındaki kuruluşlarla irtibatı sağlayacak gerekli düzenlemeleri yapar.",
+   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6331&MevzuatTur=1&MevzuatTertip=5"
+  },
+  {
+   "doc_id": "6331",
+   "article": "15",
+   "key": "6331:15",
+   "law": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu",
+   "title": "Sağlık gözetimi",
+   "heading": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu › İKİNCİ BÖLÜM – İşveren ile Çalışanların Görev, Yetki ve Yükümlülükleri › Madde 15 – Sağlık gözetimi",
+   "citation": "6331 sayılı Kanun md. 15/1-5",
+   "paragraphs": [
+    {
+     "number": 1,
+     "text": "(1) İşveren;\na) Çalışanların işyerinde maruz kalacakları sağlık ve güvenlik risklerini dikkate alarak sağlık gözetimine tabi tutulmalarını sağlar.\nb) Aşağıdaki hallerde çalışanların sağlık muayenelerinin yapılmasını sağlamak zorundadır:\n1) İşe girişlerinde.\n2) İş değişikliğinde.\n3) İş kazası, meslek hastalığı veya sağlık nedeniyle tekrarlanan işten uzaklaşmalarından sonra işe dönüşlerinde talep etmeleri hâlinde.\n4) İşin devamı süresince, çalışanın ve işin niteliği ile işyerinin tehlike sınıfına göre Bakanlıkça belirlenen düzenli aralıklarla."
+    },
+    {
+     "number": 2,
+     "text": "(2) Tehlikeli ve çok tehlikeli sınıfta yer alan işlerde çalışacaklar, yapacakları işe uygun olduklarını belirten sağlık raporu olmadan işe başlatılamaz."
+    },
+    {
+     "number": 3,
+     "text": "(3) (Değişik birinci cümle: 10/9/2014-6552/17 md.) Bu Kanun kapsamında alınması gereken sağlık raporları işyeri hekiminden alınır. 50’den az çalışanı bulunan ve az tehlikeli işyerleri için ise ÇASMER’lerden, aile hekimlerinden veya diğer kamu sağlık hizmeti sunucularından da alınabilir. Raporlara itirazlar Sağlık Bakanlığı tarafından belirlenen hakem hastanelere yapılır, verilen kararlar kesindir."
+    },
+    {
+     "number": 4,
+     "text": "(4) Sağlık gözetiminden doğan maliyet ve bu gözetimden kaynaklı her türlü ek maliyet işverence karşılanır, çalışana yansıtılamaz."
+    },
+    {
+     "number": 5,
+     "text": "(5) Sağlık muayenesi yaptırılan çalışanın özel hayatı ve itibarının korunması açısından sağlık bilgileri gizli tutulur."
+    }
+   ],
+   "text": "(1) İşveren;\na) Çalışanların işyerinde maruz kalacakları sağlık ve güvenlik risklerini dikkate alarak sağlık gözetimine tabi tutulmalarını sağlar.\nb) Aşağıdaki hallerde çalışanların sağlık muayenelerinin yapılmasını sağlamak zorundadır:\n1) İşe girişlerinde.\n2) İş değişikliğinde.\n3) İş kazası, meslek hastalığı veya sağlık nedeniyle tekrarlanan işten uzaklaşmalarından sonra işe dönüşlerinde talep etmeleri hâlinde.\n4) İşin devamı süresince, çalışanın ve işin niteliği ile işyerinin tehlike sınıfına göre Bakanlıkça belirlenen düzenli aralıklarla.\n(2) Tehlikeli ve çok tehlikeli sınıfta yer alan işlerde çalışacaklar, yapacakları işe uygun olduklarını belirten sağlık raporu olmadan işe başlatılamaz.\n(3) (Değişik birinci cümle: 10/9/2014-6552/17 md.) Bu Kanun kapsamında alınması gereken sağlık raporları işyeri hekiminden alınır. 50’den az çalışanı bulunan ve az tehlikeli işyerleri için ise ÇASMER’lerden, aile hekimlerinden veya diğer kamu sağlık hizmeti sunucularından da alınabilir. Raporlara itirazlar Sağlık Bakanlığı tarafından belirlenen hakem hastanelere yapılır, verilen kararlar kesindir.\n(4) Sağlık gözetiminden doğan maliyet ve bu gözetimden kaynaklı her türlü ek maliyet işverence karşılanır, çalışana yansıtılamaz.\n(5) Sağlık muayenesi yaptırılan çalışanın özel hayatı ve itibarının korunması açısından sağlık bilgileri gizli tutulur.",
+   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6331&MevzuatTur=1&MevzuatTertip=5"
+  },
+  {
+   "doc_id": "6331",
+   "article": "17",
+   "key": "6331:17",
+   "law": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu",
+   "title": "Çalışanların eğitimi",
+   "heading": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu › İKİNCİ BÖLÜM – İşveren ile Çalışanların Görev, Yetki ve Yükümlülükleri › Madde 17 – Çalışanların eğitimi",
+   "citation": "6331 sayılı Kanun md. 17/1-7",
+   "paragraphs": [
+    {
+     "number": 1,
+     "text": "(1) İşveren, çalışanların iş sağlığı ve güvenliği eğitimlerini almasını sağlar. Bu eğitim özellikle; işe başlamadan önce, çalışma yeri veya iş değişikliğinde, iş ekipmanının değişmesi hâlinde veya yeni teknoloji uygulanması hâlinde verilir. Eğitimler, değişen ve ortaya çıkan yeni risklere uygun olarak yenilenir, gerektiğinde ve düzenli aralıklarla tekrarlanır."
+    },
+    {
+     "number": 2,
+     "text": "(2) Çalışan temsilcileri özel olarak eğitilir."
+    },
+    {
+     "number": 3,
+     "text": "(3) Mesleki eğitim alma zorunluluğu bulunan tehlikeli ve çok tehlikeli sınıfta yer alan işlerde, yapacağı işle ilgili mesleki eğitim aldığını belgeleyemeyenler çalıştırılamaz."
+    },
+    {
+     "number": 4,
+     "text": "(4) İş kazası geçiren veya meslek hastalığına yakalanan çalışana işe başlamadan önce, söz konusu kazanın veya meslek hastalığının sebepleri, korunma yolları ve güvenli çalışma yöntemleri ile ilgili ilave eğitim verilir. Ayrıca, herhangi bir sebeple altı aydan fazla süreyle işten uzak kalanlara, tekrar işe başlatılmadan önce bilgi yenileme eğitimi verilir."
+    },
+    {
+     "number": 5,
+     "text": "(5) Tehlikeli ve çok tehlikeli sınıfta yer alan işyerlerinde; yapılacak işlerde karşılaşılacak sağlık ve güvenlik riskleri ile ilgili yeterli bilgi ve talimatları içeren eğitimin alındığına dair belge olmaksızın, başka işyerlerinden çalışmak üzere gelen çalışanlar işe başlatılamaz."
+    },
+    {
+     "number": 6,
+     "text": "(6) Geçici iş ilişkisi kurulan işveren, iş sağlığı ve güvenliği risklerine karşı çalışana gerekli eğitimin verilmesini sağlar."
+    },
+    {
+     "number": 7,
+     "text": "(7) Bu madde kapsamında verilecek eğitimin maliyeti çalışanlara yansıtılamaz. Eğitimlerde geçen süre çalışma süresinden sayılır. Eğitim sürelerinin haftalık çalışma süresinin üzerinde olması hâlinde, bu süreler fazla sürelerle çalışma veya fazla çalışma olarak değerlendirilir."
+    }
+   ],
+   "text": "(1) İşveren, çalışanların iş sağlığı ve güvenliği eğitimlerini almasını sağlar. Bu eğitim özellikle; işe başlamadan önce, çalışma yeri veya iş değişikliğinde, iş ekipmanının değişmesi hâlinde veya yeni teknoloji uygulanması hâlinde verilir. Eğitimler, değişen ve ortaya çıkan yeni risklere uygun olarak yenilenir, gerektiğinde ve düzenli aralıklarla tekrarlanır.\n(2) Çalışan temsilcileri özel olarak eğitilir.\n(3) Mesleki eğitim alma zorunluluğu bulunan tehlikeli ve çok tehlikeli sınıfta yer alan işlerde, yapacağı işle ilgili mesleki eğitim aldığını belgeleyemeyenler çalıştırılamaz.\n(4) İş kazası geçiren veya meslek hastalığına yakalanan çalışana işe başlamadan önce, söz konusu kazanın veya meslek hastalığının sebepleri, korunma yolları ve güvenli çalışma yöntemleri ile ilgili ilave eğitim verilir. Ayrıca, herhangi bir sebeple altı aydan fazla süreyle işten uzak kalanlara, tekrar işe başlatılmadan önce bilgi yenileme eğitimi verilir.\n(5) Tehlikeli ve çok tehlikeli sınıfta yer alan işyerlerinde; yapılacak işlerde karşılaşılacak sağlık ve güvenlik riskleri ile ilgili yeterli bilgi ve talimatları içeren eğitimin alındığına dair belge olmaksızın, başka işyerlerinden çalışmak üzere gelen çalışanlar işe başlatılamaz.\n(6) Geçici iş ilişkisi kurulan işveren, iş sağlığı ve güvenliği risklerine karşı çalışana gerekli eğitimin verilmesini sağlar.\n(7) Bu madde kapsamında verilecek eğitimin maliyeti çalışanlara yansıtılamaz. Eğitimlerde geçen süre çalışma süresinden sayılır. Eğitim sürelerinin haftalık çalışma süresinin üzerinde olması hâlinde, bu süreler fazla sürelerle çalışma veya fazla çalışma olarak değerlendirilir.",
+   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6331&MevzuatTur=1&MevzuatTertip=5"
+  },
+  {
+   "doc_id": "6331",
+   "article": "20",
+   "key": "6331:20",
+   "law": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu",
+   "title": "Çalışan temsilcisi",
+   "heading": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu › İKİNCİ BÖLÜM – İşveren ile Çalışanların Görev, Yetki ve Yükümlülükleri › Madde 20 – Çalışan temsilcisi",
+   "citation": "6331 sayılı Kanun md. 20/1-5",
+   "paragraphs": [
+    {
+     "number": 1,
+     "text": "(1) İşveren; işyerinin değişik bölümlerindeki riskler ve çalışan sayılarını göz önünde bulundurarak dengeli dağılıma özen göstermek kaydıyla, çalışanlar arasında yapılacak seçim veya seçimle belirlenemediği durumda atama yoluyla, aşağıda belirtilen sayılarda çalışan temsilcisini görevlendirir:\na) İki ile elli arasında çalışanı bulunan işyerlerinde bir.\nb) Ellibir ile yüz arasında çalışanı bulunan işyerlerinde iki.\nc) Yüzbir ile beşyüz arasında çalışanı bulunan işyerlerinde üç.\nç) Beşyüzbir ile bin arasında çalışanı bulunan işyerlerinde dört.\nd) Binbir ile ikibin arasında çalışanı bulunan işyerlerinde beş.\ne) İkibinbir ve üzeri çalışanı bulunan işyerlerinde altı."
+    },
+    {
+     "number": 2,
+     "text": "(2) Birden fazla çalışan temsilcisinin bulunması durumunda baş temsilci, çalışan temsilcileri arasında yapılacak seçimle belirlenir."
+    },
+    {
+     "number": 3,
+     "text": "(3) Çalışan temsilcileri, tehlike kaynağının yok edilmesi veya tehlikeden kaynaklanan riskin azaltılması için, işverene öneride bulunma ve işverenden gerekli tedbirlerin alınmasını isteme hakkına sahiptir."
+    },
+    {
+     "number": 4,
+     "text": "(4) Görevlerini yürütmeleri nedeniyle, çalışan temsilcileri ve destek elemanlarının hakları kısıtlanamaz ve görevlerini yerine getirebilmeleri için işveren tarafından gerekli imkânlar sağlanır."
+    },
+    {
+     "number": 5,
+     "text": "(5) İşyerinde yetkili sendika bulunması hâlinde, işyeri sendika temsilcileri çalışan temsilcisi olarak da görev yapar."
+    }
+   ],
+   "text": "(1) İşveren; işyerinin değişik bölümlerindeki riskler ve çalışan sayılarını göz önünde bulundurarak dengeli dağılıma özen göstermek kaydıyla, çalışanlar arasında yapılacak seçim veya seçimle belirlenemediği durumda atama yoluyla, aşağıda belirtilen sayılarda çalışan temsilcisini görevlendirir:\na) İki ile elli arasında çalışanı bulunan işyerlerinde bir.\nb) Ellibir ile yüz arasında çalışanı bulunan işyerlerinde iki.\nc) Yüzbir ile beşyüz arasında çalışanı bulunan işyerlerinde üç.\nç) Beşyüzbir ile bin arasında çalışanı bulunan işyerlerinde dört.\nd) Binbir ile ikibin arasında çalışanı bulunan işyerlerinde beş.\ne) İkibinbir ve üzeri çalışanı bulunan işyerlerinde altı.\n(2) Birden fazla çalışan temsilcisinin bulunması durumunda baş temsilci, çalışan temsilcileri arasında yapılacak seçimle belirlenir.\n(3) Çalışan temsilcileri, tehlike kaynağının yok edilmesi veya tehlikeden kaynaklanan riskin azaltılması için, işverene öneride bulunma ve işverenden gerekli tedbirlerin alınmasını isteme hakkına sahiptir.\n(4) Görevlerini yürütmeleri nedeniyle, çalışan temsilcileri ve destek elemanlarının hakları kısıtlanamaz ve görevlerini yerine getirebilmeleri için işveren tarafından gerekli imkânlar sağlanır.\n(5) İşyerinde yetkili sendika bulunması hâlinde, işyeri sendika temsilcileri çalışan temsilcisi olarak da görev yapar.",
+   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6331&MevzuatTur=1&MevzuatTertip=5"
+  },
+  {
+   "doc_id": "6331",
+   "article": "22",
+   "key": "6331:22",
+   "law": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu",
+   "title": "İş sağlığı ve güvenliği kurulu",
+   "heading": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu › ÜÇÜNCÜ BÖLÜM – Konsey, Kurul ve Koordinasyon › Madde 22 – İş sağlığı ve güvenliği kurulu",
+   "citation": "6331 sayılı Kanun md. 22/1-3",
+   "paragraphs": [
+    {
+     "number": 1,
+     "text": "(1) Elli ve daha fazla çalışanın bulunduğu ve altı aydan fazla süren sürekli işlerin yapıldığı işyerlerinde işveren, iş sağlığı ve güvenliği ile ilgili çalışmalarda bulunmak üzere kurul oluşturur. İşveren, iş sağlığı ve güvenliği mevzuatına uygun kurul kararlarını uygular."
+    },
+    {
+     "number": 2,
+     "text": "(2) Altı aydan fazla süren asıl işveren-alt işveren ilişkisinin bulunduğu hallerde;\na) Asıl işveren ve alt işveren tarafından ayrı ayrı kurul oluşturulmuş ise, faaliyetlerin yürütülmesi ve kararların uygulanması konusunda iş birliği ve koordinasyon asıl işverence sağlanır.\nb) Asıl işveren tarafından kurul oluşturulmuş ise, kurul oluşturması gerekmeyen alt işveren, koordinasyonu sağlamak üzere vekâleten yetkili bir temsilci atar.\nc) İşyerinde kurul oluşturması gerekmeyen asıl işveren, alt işverenin oluşturduğu kurula iş birliği ve koordinasyonu sağlamak üzere vekâleten yetkili bir temsilci atar.\nç) Kurul oluşturması gerekmeyen asıl işveren ve alt işverenin toplam çalışan sayısı elliden fazla ise, koordinasyonu asıl işverence yapılmak kaydıyla, asıl işveren ve alt işveren tarafından birlikte bir kurul oluşturulur."
+    },
+    {
+     "number": 3,
+     "text": "(3) Aynı çalışma alanında birden fazla işverenin bulunması ve bu işverenlerce birden fazla kurulun oluşturulması hâlinde işverenler, birbirlerinin çalışmalarını etkileyebilecek kurul kararları hakkında diğer işverenleri bilgilendirir."
+    }
+   ],
+   "text": "(1) Elli ve daha fazla çalışanın bulunduğu ve altı aydan fazla süren sürekli işlerin yapıldığı işyerlerinde işveren, iş sağlığı ve güvenliği ile ilgili çalışmalarda bulunmak üzere kurul oluşturur. İşveren, iş sağlığı ve güvenliği mevzuatına uygun kurul kararlarını uygular.\n(2) Altı aydan fazla süren asıl işveren-alt işveren ilişkisinin bulunduğu hallerde;\na) Asıl işveren ve alt işveren tarafından ayrı ayrı kurul oluşturulmuş ise, faaliyetlerin yürütülmesi ve kararların uygulanması konusunda iş birliği ve koordinasyon asıl işverence sağlanır.\nb) Asıl işveren tarafından kurul oluşturulmuş ise, kurul oluşturması gerekmeyen alt işveren, koordinasyonu sağlamak üzere vekâleten yetkili bir temsilci atar.\nc) İşyerinde kurul oluşturması gerekmeyen asıl işveren, alt işverenin oluşturduğu kurula iş birliği ve koordinasyonu sağlamak üzere vekâleten yetkili bir temsilci atar.\nç) Kurul oluşturması gerekmeyen asıl işveren ve alt işverenin toplam çalışan sayısı elliden fazla ise, koordinasyonu asıl işverence yapılmak kaydıyla, asıl işveren ve alt işveren tarafından birlikte bir kurul oluşturulur.\n(3) Aynı çalışma alanında birden fazla işverenin bulunması ve bu işverenlerce birden fazla kurulun oluşturulması hâlinde işverenler, birbirlerinin çalışmalarını etkileyebilecek kurul kararları hakkında diğer işverenleri bilgilendirir.",
+   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6331&MevzuatTur=1&MevzuatTertip=5"
+  },
+  {
+   "doc_id": "6331",
+   "article": "gecici-4",
+   "key": "6331:gecici-4",
+   "law": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu",
+   "title": "İş güvenliği uzmanı görevlendirme yükümlülüğü",
+   "heading": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu › BEŞİNCİ BÖLÜM – Çeşitli ve Geçici Hükümler › Geçici Madde 4 – İş güvenliği uzmanı görevlendirme yükümlülüğü",
+   "citation": "6331 sayılı Kanun geçici md. 4/1-3",
+   "paragraphs": [
+    {
+     "number": 1,
+     "text": "(1) (Değişik: 4/4/2015-6645/6 md.) Bu Kanunun 8 inci maddesinde belirtilen çok tehlikeli sınıfta yer alan işyerlerinde (A) sınıfı belgeye sahip iş güvenliği uzmanı görevlendirme yükümlülüğü, 38 inci maddenin birinci fıkrasının (a) bendinin (1) numaralı alt bendinde yer alan yürürlük tarihine kadar (B) sınıfı belgeye sahip iş güvenliği uzmanı görevlendirilmesi; tehlikeli sınıfta yer alan işyerlerinde ise (B) sınıfı belgeye sahip iş güvenliği uzmanı görevlendirme yükümlülüğü, 38 inci maddenin birinci fıkrasının (a) bendinin (1) numaralı alt bendinde yer alan yürürlük tarihine kadar (C) sınıfı belgeye sahip iş güvenliği uzmanı görevlendirilmesi kaydıyla yerine getirilmiş sayılır."
+    },
+    {
+     "number": 2,
+     "text": "(2) (Ek: 12/7/2013-6495/55 md.) Bakanlık, usul ve esaslarını belirlemek kaydıyla, iş güvenliği uzmanlığı belgesine sahip olanlara, Sosyal Güvenlik Kurumuna ödenmiş olan prim gün sayısı ile sahip oldukları belge sınıfı gibi hususları dikkate alarak üst sınıflardaki iş güvenliği uzmanlığı belgesi alabilmeleri için fıkranın yürürlüğe girdiği tarihten itibaren bir yıl içinde kullanılmak şartıyla en fazla iki sınav hakkı verilmesine dair gerekli düzenlemeyi yapmaya yetkilidir."
+    },
+    {
+     "number": 3,
+     "text": "(3) (Ek: 4/4/2015-6645/6 md.) İkinci fıkraya göre iş güvenliği uzmanlığı belge yükseltme sınavlarında başarılı olup belge almaya hak kazananların hakları saklıdır."
+    }
+   ],
+   "text": "(1) (Değişik: 4/4/2015-6645/6 md.) Bu Kanunun 8 inci maddesinde belirtilen çok tehlikeli sınıfta yer alan işyerlerinde (A) sınıfı belgeye sahip iş güvenliği uzmanı görevlendirme yükümlülüğü, 38 inci maddenin birinci fıkrasının (a) bendinin (1) numaralı alt bendinde yer alan yürürlük tarihine kadar (B) sınıfı belgeye sahip iş güvenliği uzmanı görevlendirilmesi; tehlikeli sınıfta yer alan işyerlerinde ise (B) sınıfı belgeye sahip iş güvenliği uzmanı görevlendirme yükümlülüğü, 38 inci maddenin birinci fıkrasının (a) bendinin (1) numaralı alt bendinde yer alan yürürlük tarihine kadar (C) sınıfı belgeye sahip iş güvenliği uzmanı görevlendirilmesi kaydıyla yerine getirilmiş sayılır.\n(2) (Ek: 12/7/2013-6495/55 md.) Bakanlık, usul ve esaslarını belirlemek kaydıyla, iş güvenliği uzmanlığı belgesine sahip olanlara, Sosyal Güvenlik Kurumuna ödenmiş olan prim gün sayısı ile sahip oldukları belge sınıfı gibi hususları dikkate alarak üst sınıflardaki iş güvenliği uzmanlığı belgesi alabilmeleri için fıkranın yürürlüğe girdiği tarihten itibaren bir yıl içinde kullanılmak şartıyla en fazla iki sınav hakkı verilmesine dair gerekli düzenlemeyi yapmaya yetkilidir.\n(3) (Ek: 4/4/2015-6645/6 md.) İkinci fıkraya göre iş güvenliği uzmanlığı belge yükseltme sınavlarında başarılı olup belge almaya hak kazananların hakları saklıdır.",
+   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6331&MevzuatTur=1&MevzuatTertip=5"
+  },
+  {
+   "doc_id": "16925",
+   "article": "12",
+   "key": "16925:12",
+   "law": "16925 sayılı İş Sağlığı ve Güvenliği Risk Değerlendirmesi Yönetmeliği",
+   "title": "Risk değerlendirmesinin yenilenmesi",
+   "heading": "16925 sayılı İş Sağlığı ve Güvenliği Risk Değerlendirmesi Yönetmeliği › ÜÇÜNCÜ BÖLÜM – Risk Değerlendirmesi Aşamaları › Madde 12 – Risk değerlendirmesinin yenilenmesi",
+   "citation": "16925 sayılı Yönetmelik md. 12/1-2",
+   "paragraphs": [
+    {
+     "number": 1,
+     "text": "(1) Yapılmış olan risk değerlendirmesi; tehlike sınıfına göre çok tehlikeli, tehlikeli ve az tehlikeli işyerlerinde sırasıyla en geç iki, dört ve altı yılda bir yenilenir."
+    },
+    {
+     "number": 2,
+     "text": "(2) Aşağıda belirtilen durumlarda ortaya çıkabilecek yeni risklerin, işyerinin tamamını veya bir bölümünü etkiliyor olması göz önünde bulundurularak risk değerlendirmesi tamamen veya kısmen yenilenir.\na) İşyerinin taşınması veya binalarda değişiklik yapılması.\nb) İşyerinde uygulanan teknoloji, kullanılan madde ve ekipmanlarda değişiklikler meydana gelmesi.\nc) Üretim yönteminde değişiklikler olması.\nç) İş kazası, meslek hastalığı veya ramak kala olay meydana gelmesi.\nd) Çalışma ortamına ait sınır değerlere ilişkin bir mevzuat değişikliği olması.\ne) Çalışma ortamı ölçümü ve sağlık gözetim sonuçlarına göre gerekli görülmesi.\nf) İşyeri dışından kaynaklanan ve işyerini etkileyebilecek yeni bir tehlikenin ortaya çıkması."
+    }
+   ],
+   "text": "(1) Yapılmış olan risk değerlendirmesi; tehlike sınıfına göre çok tehlikeli, tehlikeli ve az tehlikeli işyerlerinde sırasıyla en geç iki, dört ve altı yılda bir yenilenir.\n(2) Aşağıda belirtilen durumlarda ortaya çıkabilecek yeni risklerin, işyerinin tamamını veya bir bölümünü etkiliyor olması göz önünde bulundurularak risk değerlendirmesi tamamen veya kısmen yenilenir.\na) İşyerinin taşınması veya binalarda değişiklik yapılması.\nb) İşyerinde uygulanan teknoloji, kullanılan madde ve ekipmanlarda değişiklikler meydana gelmesi.\nc) Üretim yönteminde değişiklikler olması.\nç) İş kazası, meslek hastalığı veya ramak kala olay meydana gelmesi.\nd) Çalışma ortamına ait sınır değerlere ilişkin bir mevzuat değişikliği olması.\ne) Çalışma ortamı ölçümü ve sağlık gözetim sonuçlarına göre gerekli görülmesi.\nf) İşyeri dışından kaynaklanan ve işyerini etkileyebilecek yeni bir tehlikenin ortaya çıkması.",
+   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=16925&MevzuatTur=7&MevzuatTertip=5"
+  },
+  {
+   "doc_id": "4857",
+   "article": "14",
+   "key": "4857:14",
+   "law": "4857 sayılı İş Kanunu",
+   "title": "Çağrı üzerine çalışma ve uzaktan çalışma",
+   "heading": "4857 sayılı İş Kanunu › İKİNCİ BÖLÜM – İş Sözleşmesi, Türleri ve Feshi › Madde 14 – Çağrı üzerine çalışma ve uzaktan çalışma",
+   "citation": "4857 sayılı Kanun md. 14/1-7",
+   "paragraphs": [
+    {
+     "number": 1,
+     "text": "Yazılı sözleşme ile işçinin yapmayı üstlendiği işle ilgili olarak kendisine ihtiyaç duyulması halinde iş görme ediminin yerine getirileceğinin kararlaştırıldığı iş ilişkisi, çağrı üzerine çalışmaya dayalı kısmi süreli bir iş sözleşmesidir."
+    },
+    {
+     "number": 2,
+     "text": "Hafta, ay veya yıl gibi bir zaman dilimi içinde işçinin ne kadar süreyle çalışacağını taraflar belirlemedikleri takdirde, haftalık çalışma süresi yirmi saat kararlaştırılmış sayılır. Çağrı üzerine çalıştırılmak için belirlenen sürede işçi çalıştırılsın veya çalıştırılmasın ücrete hak kazanır."
+    },
+    {
+     "number": 3,
+     "text": "İşçiden iş görme borcunu yerine getirmesini çağrı yoluyla talep hakkına sahip olan işveren, bu çağrıyı, aksi kararlaştırılmadıkça, işçinin çalışacağı zamandan en az dört gün önce yapmak zorundadır. Süreye uygun çağrı üzerine işçi iş görme edimini yerine getirmekle yükümlüdür. Sözleşmede günlük çalışma süresi kararlaştırılmamış ise, işveren her çağrıda işçiyi günde en az dört saat üst üste çalıştırmak zorundadır."
+    },
+    {
+     "number": 4,
+     "text": "(Ek fıkra: 6/5/2016-6715/2 md.) Uzaktan çalışma; işçinin, işveren tarafından oluşturulan iş organizasyonu kapsamında iş görme edimini evinde ya da teknolojik iletişim araçları ile işyeri dışında yerine getirmesi esasına dayalı ve yazılı olarak kurulan iş ilişkisidir."
+    },
+    {
+     "number": 5,
+     "text": "(Ek fıkra: 6/5/2016-6715/2 md.) Dördüncü fıkraya göre yapılacak iş sözleşmesinde; işin tanımı, yapılma şekli, işin süresi ve yeri, ücret ve ücretin ödenmesine ilişkin hususlar, işveren tarafından sağlanan ekipman ve bunların korunmasına ilişkin yükümlülükler, işverenin işçiyle iletişim kurması ile genel ve özel çalışma şartlarına ilişkin hükümler yer alır."
+    },
+    {
+     "number": 6,
+     "text": "(Ek fıkra: 6/5/2016-6715/2 md.) Uzaktan çalışmada işçiler, esaslı neden olmadıkça salt iş sözleşmesinin niteliğinden ötürü emsal işçiye göre farklı işleme tabi tutulamaz. İşveren, uzaktan çalışma ilişkisiyle iş verdiği çalışanın yaptığı işin niteliğini dikkate alarak iş sağlığı ve güvenliği önlemleri hususunda çalışanı bilgilendirmek, gerekli eğitimi vermek, sağlık gözetimini sağlamak ve sağladığı ekipmanla ilgili gerekli iş güvenliği tedbirlerini almakla yükümlüdür."
+    },
+    {
+     "number": 7,
+     "text": "(Ek fıkra: 6/5/2016-6715/2 md.) Uzaktan çalışmanın usul ve esasları, işin niteliği dikkate alınarak hangi işlerde uzaktan çalışmanın yapılamayacağı, verilerin korunması ve paylaşılmasına ilişkin işletme kurallarının uygulanması ile diğer hususlar Çalışma ve Sosyal Güvenlik Bakanlığı tarafından çıkarılan yönetmelikle belirlenir."
+    }
+   ],
+   "text": "Yazılı sözleşme ile işçinin yapmayı üstlendiği işle ilgili olarak kendisine ihtiyaç duyulması halinde iş görme ediminin yerine getirileceğinin kararlaştırıldığı iş ilişkisi, çağrı üzerine çalışmaya dayalı kısmi süreli bir iş sözleşmesidir.\nHafta, ay veya yıl gibi bir zaman dilimi içinde işçinin ne kadar süreyle çalışacağını taraflar belirlemedikleri takdirde, haftalık çalışma süresi yirmi saat kararlaştırılmış sayılır. Çağrı üzerine çalıştırılmak için belirlenen sürede işçi çalıştırılsın veya çalıştırılmasın ücrete hak kazanır.\nİşçiden iş görme borcunu yerine getirmesini çağrı yoluyla talep hakkına sahip olan işveren, bu çağrıyı, aksi kararlaştırılmadıkça, işçinin çalışacağı zamandan en az dört gün önce yapmak zorundadır. Süreye uygun çağrı üzerine işçi iş görme edimini yerine getirmekle yükümlüdür. Sözleşmede günlük çalışma süresi kararlaştırılmamış ise, işveren her çağrıda işçiyi günde en az dört saat üst üste çalıştırmak zorundadır.\n(Ek fıkra: 6/5/2016-6715/2 md.) Uzaktan çalışma; işçinin, işveren tarafından oluşturulan iş organizasyonu kapsamında iş görme edimini evinde ya da teknolojik iletişim araçları ile işyeri dışında yerine getirmesi esasına dayalı ve yazılı olarak kurulan iş ilişkisidir.\n(Ek fıkra: 6/5/2016-6715/2 md.) Dördüncü fıkraya göre yapılacak iş sözleşmesinde; işin tanımı, yapılma şekli, işin süresi ve yeri, ücret ve ücretin ödenmesine ilişkin hususlar, işveren tarafından sağlanan ekipman ve bunların korunmasına ilişkin yükümlülükler, işverenin işçiyle iletişim kurması ile genel ve özel çalışma şartlarına ilişkin hükümler yer alır.\n(Ek fıkra: 6/5/2016-6715/2 md.) Uzaktan çalışmada işçiler, esaslı neden olmadıkça salt iş sözleşmesinin niteliğinden ötürü emsal işçiye göre farklı işleme tabi tutulamaz. İşveren, uzaktan çalışma ilişkisiyle iş verdiği çalışanın yaptığı işin niteliğini dikkate alarak iş sağlığı ve güvenliği önlemleri hususunda çalışanı bilgilendirmek, gerekli eğitimi vermek, sağlık gözetimini sağlamak ve sağladığı ekipmanla ilgili gerekli iş güvenliği tedbirlerini almakla yükümlüdür.\n(Ek fıkra: 6/5/2016-6715/2 md.) Uzaktan çalışmanın usul ve esasları, işin niteliği dikkate alınarak hangi işlerde uzaktan çalışmanın yapılamayacağı, verilerin korunması ve paylaşılmasına ilişkin işletme kurallarının uygulanması ile diğer hususlar Çalışma ve Sosyal Güvenlik Bakanlığı tarafından çıkarılan yönetmelikle belirlenir.",
+   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+  },
+  {
+   "doc_id": "4857",
+   "article": "30",
+   "key": "4857:30",
+   "law": "4857 sayılı İş Kanunu",
+   "title": "Engelli ve eski hükümlü çalıştırma zorunluluğu",
+   "heading": "4857 sayılı İş Kanunu › İKİNCİ BÖLÜM – İş Sözleşmesi, Türleri ve Feshi › Madde 30 – Engelli ve eski hükümlü çalıştırma zorunluluğu",
+   "citation": "4857 sayılı Kanun md. 30/1-8",
+   "paragraphs": [
+    {
+     "number": 1,
+     "text": "(Değişik : 15/5/2008-5763/2 md.) İşverenler, elli veya daha fazla işçi çalıştırdıkları özel sektör işyerlerinde yüzde üç engelli, kamu işyerlerinde ise yüzde dört engelli ve yüzde iki eski hükümlü işçiyi veya 21/6/1927 tarihli ve 1111 sayılı Askerlik Kanunu veya 16/6/1927 tarihli ve 1076 sayılı Yedek Subaylar ve Yedek Askeri Memurlar Kanunu kapsamına giren ve askerlik hizmetini yaparken 12/4/1991 tarihli ve 3713 sayılı Terörle Mücadele Kanununun 21 inci maddesinde sayılan terör olaylarının sebep ve tesiri sonucu malul sayılmayacak şekilde yaralananları meslek, beden ve ruhi durumlarına uygun işlerde çalıştırmakla yükümlüdürler. Aynı il sınırları içinde birden fazla işyeri bulunan işverenin bu kapsamda çalıştırmakla yükümlü olduğu işçi sayısı, toplam işçi sayısına göre hesaplanır."
+    },
+    {
+     "number": 2,
+     "text": "Bu kapsamda çalıştırılacak işçi sayısının tespitinde belirli ve belirsiz süreli iş sözleşmesine göre çalıştırılan işçiler esas alınır. Kısmi süreli iş sözleşmesine göre çalışanlar, çalışma süreleri dikkate alınarak tam süreli çalışmaya dönüştürülür. Oranın hesaplanmasında yarıma kadar kesirler dikkate alınmaz, yarım ve daha fazla olanlar tama dönüştürülür. İşyerinin işçisi iken engelli hâle gelenlere öncelik tanınır."
+    },
+    {
+     "number": 3,
+     "text": "İşverenler çalıştırmakla yükümlü oldukları işçileri Türkiye İş Kurumu aracılığı ile sağlarlar. Bu kapsamda çalıştırılacak işçilerin nitelikleri, hangi işlerde çalıştırılabilecekleri, bunların işyerlerinde genel hükümler dışında bağlı olacakları özel çalışma ile mesleğe yöneltilmeleri, mesleki yönden işverence nasıl işe alınacakları, Aile ve Sosyal Politikalar Bakanlığının görüşü alınarak Çalışma ve Sosyal Güvenlik Bakanlığınca çıkarılacak yönetmelikle düzenlenir."
+    },
+    {
+     "number": 4,
+     "text": "Yer altı ve su altı işlerinde engelli işçi çalıştırılamaz ve yukarıdaki hükümler uyarınca işyerlerindeki işçi sayısının tespitinde yer altı ve su altı işlerinde çalışanlar hesaba katılmaz."
+    },
+    {
+     "number": 5,
+     "text": "Bir işyerinden malulen ayrılmak zorunda kalıp da sonradan maluliyeti ortadan kalkan işçiler eski işyerlerinde tekrar işe alınmalarını istedikleri takdirde, işveren bunları eski işleri veya benzeri işlerde boş yer varsa derhal, yoksa boşalacak ilk işe başka isteklilere tercih ederek, o andaki şartlarla işe almak zorundadır. Aranan şartlar bulunduğu halde işveren iş sözleşmesi yapma yükümlülüğünü yerine getirmezse, işe alınma isteğinde bulunan eski işçiye altı aylık ücret tutarında tazminat öder."
+    },
+    {
+     "number": 6,
+     "text": "Özel sektör işverenlerince bu madde kapsamında çalıştırılan 17/7/1964 tarihli ve 506 sayılı Sosyal Sigortalar Kanununa tabi engelli sigortalılar ile 1/7/2005 tarihli ve 5378 sayılı Kanunun 14 üncü maddesinde belirtilen korumalı işyerlerinde çalıştırılan engelli sigortalıların, aynı Kanunun 72 nci ve 73 üncü maddelerinde sayılan ve 78 inci maddesiyle belirlenen prime esas kazanç alt sınırı üzerinden hesaplanan sigorta primine ait işveren hisselerinin tamamı, kontenjan fazlası engelli çalıştıran, yükümlü olmadıkları halde engelli çalıştıran işverenlerin bu şekilde çalıştırdıkları her bir engelli için prime esas kazanç alt sınırı üzerinden hesaplanan sigorta primine ait işveren hisselerinin tamamı Hazinece karşılanır.\nİşveren hissesine ait primlerin Hazinece karşılanabilmesi için işverenlerin çalıştırdıkları sigortalılarla ilgili olarak 506 sayılı Kanun uyarınca aylık prim ve hizmet belgelerinin yasal süresi içerisinde Sosyal Güvenlik Kurumuna verilmesi ve sigortalıların tamamına ait sigorta primlerinin sigortalı hissesine isabet eden tutarı ile Hazinece karşılanmayan işveren hissesine ait tutarın ödenmiş olması şarttır.\nBu fıkraya göre işveren tarafından ödenmesi gereken primlerin geç ödenmesi halinde, Hazinece Sosyal Güvenlik Kurumuna yapılacak ödemenin gecikmesinden kaynaklanan gecikme zammı, işverenden tahsil edilir.\nHazinece karşılanan prim tutarları gelir ve kurumlar vergisi uygulamalarında gider veya maliyet unsuru olarak dikkate alınmaz.\n(Ek cümle:\n31/7/2008-5797/10 md.) Bu fıkrada düzenlenen teşvik, kamu idareleri hariç 506 sayılı Kanun kapsamındaki sigortalılara ilişkin matrah ve oranlar üzerinden olmak üzere, 506 sayılı Kanunun geçici 20 nci maddesi kapsamındaki sandıkların statülerine tabi personeli için de uygulanır.\nBu fıkranın uygulanmasına ilişkin usul ve esaslar Maliye Bakanlığı ile Çalışma ve Sosyal Güvenlik Bakanlığı ve Hazine Müsteşarlığı tarafından müştereken belirlenir."
+    },
+    {
+     "number": 7,
+     "text": "(Değişik yedinci fıkra: 11/10/2011-KHK-665/28 md.) Bu maddeye aykırılık hallerinde 101 inci madde uyarınca tahsil edilecek cezalar, engellilerin ve eski hükümlülerin kendi işini kurmaları, engellinin iş bulmasını sağlayacak destek teknolojileri, engellinin işe yerleştirilmesi, işe ve işyerine uyumunun sağlanması ve bu gibi projelerde kullanılır. Tahsil edilen cezaların kullanımına ilişkin hususlar, Türkiye İş Kurumunun koordinatörlüğünde, Çalışma ve Sosyal Güvenlik Bakanlığı Çalışma Genel Müdürlüğü ile İş Sağlığı ve Güvenliği Genel Müdürlüğü, Aile ve Sosyal Politikalar Bakanlığı Engelli ve Yaşlı Hizmetleri Genel Müdürlüğü, Adalet Bakanlığı Ceza ve Tevkif Evleri Genel Müdürlüğü, en çok işçi ve işvereni temsil eden üst kuruluşların ve en çok engelliyi temsil eden üst kuruluşun birer temsilcisinden oluşan komisyon tarafından karara bağlanır. Komisyonun çalışma usul ve esasları Çalışma ve Sosyal Güvenlik Bakanlığınca çıkarılan yönetmelikle düzenlenir."
+    },
+    {
+     "number": 8,
+     "text": "Eski hükümlü çalıştırılmasında, kanunlardaki kamu güvenliği ile ilgili hizmetlere ilişkin özel hükümler saklıdır."
+    }
+   ],
+   "text": "(Değişik : 15/5/2008-5763/2 md.) İşverenler, elli veya daha fazla işçi çalıştırdıkları özel sektör işyerlerinde yüzde üç engelli, kamu işyerlerinde ise yüzde dört engelli ve yüzde iki eski hükümlü işçiyi veya 21/6/1927 tarihli ve 1111 sayılı Askerlik Kanunu veya 16/6/1927 tarihli ve 1076 sayılı Yedek Subaylar ve Yedek Askeri Memurlar Kanunu kapsamına giren ve askerlik hizmetini yaparken 12/4/1991 tarihli ve 3713 sayılı Terörle Mücadele Kanununun 21 inci maddesinde sayılan terör olaylarının sebep ve tesiri sonucu malul sayılmayacak şekilde yaralananları meslek, beden ve ruhi durumlarına uygun işlerde çalıştırmakla yükümlüdürler. Aynı il sınırları içinde birden fazla işyeri bulunan işverenin bu kapsamda çalıştırmakla yükümlü olduğu işçi sayısı, toplam işçi sayısına göre hesaplanır.\nBu kapsamda çalıştırılacak işçi sayısının tespitinde belirli ve belirsiz süreli iş sözleşmesine göre çalıştırılan işçiler esas alınır. Kısmi süreli iş sözleşmesine göre çalışanlar, çalışma süreleri dikkate alınarak tam süreli çalışmaya dönüştürülür. Oranın hesaplanmasında yarıma kadar kesirler dikkate alınmaz, yarım ve daha fazla olanlar tama dönüştürülür. İşyerinin işçisi iken engelli hâle gelenlere öncelik tanınır.\nİşverenler çalıştırmakla yükümlü oldukları işçileri Türkiye İş Kurumu aracılığı ile sağlarlar. Bu kapsamda çalıştırılacak işçilerin nitelikleri, hangi işlerde çalıştırılabilecekleri, bunların işyerlerinde genel hükümler dışında bağlı olacakları özel çalışma ile mesleğe yöneltilmeleri, mesleki yönden işverence nasıl işe alınacakları, Aile ve Sosyal Politikalar Bakanlığının görüşü alınarak Çalışma ve Sosyal Güvenlik Bakanlığınca çıkarılacak yönetmelikle düzenlenir.\nYer altı ve su altı işlerinde engelli işçi çalıştırılamaz ve yukarıdaki hükümler uyarınca işyerlerindeki işçi sayısının tespitinde yer altı ve su altı işlerinde çalışanlar hesaba katılmaz.\nBir işyerinden malulen ayrılmak zorunda kalıp da sonradan maluliyeti ortadan kalkan işçiler eski işyerlerinde tekrar işe alınmalarını istedikleri takdirde, işveren bunları eski işleri veya benzeri işlerde boş yer varsa derhal, yoksa boşalacak ilk işe başka isteklilere tercih ederek, o andaki şartlarla işe almak zorundadır. Aranan şartlar bulunduğu halde işveren iş sözleşmesi yapma yükümlülüğünü yerine getirmezse, işe alınma isteğinde bulunan eski işçiye altı aylık ücret tutarında tazminat öder.\nÖzel sektör işverenlerince bu madde kapsamında çalıştırılan 17/7/1964 tarihli ve 506 sayılı Sosyal Sigortalar Kanununa tabi engelli sigortalılar ile 1/7/2005 tarihli ve 5378 sayılı Kanunun 14 üncü maddesinde belirtilen korumalı işyerlerinde çalıştırılan engelli sigortalıların, aynı Kanunun 72 nci ve 73 üncü maddelerinde sayılan ve 78 inci maddesiyle belirlenen prime esas kazanç alt sınırı üzerinden hesaplanan sigorta primine ait işveren hisselerinin tamamı, kontenjan fazlası engelli çalıştıran, yükümlü olmadıkları halde engelli çalıştıran işverenlerin bu şekilde çalıştırdıkları her bir engelli için prime esas kazanç alt sınırı üzerinden hesaplanan sigorta primine ait işveren hisselerinin tamamı Hazinece karşılanır.\nİşveren hissesine ait primlerin Hazinece karşılanabilmesi için işverenlerin çalıştırdıkları sigortalılarla ilgili olarak 506 sayılı Kanun uyarınca aylık prim ve hizmet belgelerinin yasal süresi içerisinde Sosyal Güvenlik Kurumuna verilmesi ve sigortalıların tamamına ait sigorta primlerinin sigortalı hissesine isabet eden tutarı ile Hazinece karşılanmayan işveren hissesine ait tutarın ödenmiş olması şarttır.\nBu fıkraya göre işveren tarafından ödenmesi gereken primlerin geç ödenmesi halinde, Hazinece Sosyal Güvenlik Kurumuna yapılacak ödemenin gecikmesinden kaynaklanan gecikme zammı, işverenden tahsil edilir.\nHazinece karşılanan prim tutarları gelir ve kurumlar vergisi uygulamalarında gider veya maliyet unsuru olarak dikkate alınmaz.\n(Ek cümle:\n31/7/2008-5797/10 md.) Bu fıkrada düzenlenen teşvik, kamu idareleri hariç 506 sayılı Kanun kapsamındaki sigortalılara ilişkin matrah ve oranlar üzerinden olmak üzere, 506 sayılı Kanunun geçici 20 nci maddesi kapsamındaki sandıkların statülerine tabi personeli için de uygulanır.\nBu fıkranın uygulanmasına ilişkin usul ve esaslar Maliye Bakanlığı ile Çalışma ve Sosyal Güvenlik Bakanlığı ve Hazine Müsteşarlığı tarafından müştereken belirlenir.\n(Değişik yedinci fıkra: 11/10/2011-KHK-665/28 md.) Bu maddeye aykırılık hallerinde 101 inci madde uyarınca tahsil edilecek cezalar, engellilerin ve eski hükümlülerin kendi işini kurmaları, engellinin iş bulmasını sağlayacak destek teknolojileri, engellinin işe yerleştirilmesi, işe ve işyerine uyumunun sağlanması ve bu gibi projelerde kullanılır. Tahsil edilen cezaların kullanımına ilişkin hususlar, Türkiye İş Kurumunun koordinatörlüğünde, Çalışma ve Sosyal Güvenlik Bakanlığı Çalışma Genel Müdürlüğü ile İş Sağlığı ve Güvenliği Genel Müdürlüğü, Aile ve Sosyal Politikalar Bakanlığı Engelli ve Yaşlı Hizmetleri Genel Müdürlüğü, Adalet Bakanlığı Ceza ve Tevkif Evleri Genel Müdürlüğü, en çok işçi ve işvereni temsil eden üst kuruluşların ve en çok engelliyi temsil eden üst kuruluşun birer temsilcisinden oluşan komisyon tarafından karara bağlanır. Komisyonun çalışma usul ve esasları Çalışma ve Sosyal Güvenlik Bakanlığınca çıkarılan yönetmelikle düzenlenir.\nEski hükümlü çalıştırılmasında, kanunlardaki kamu güvenliği ile ilgili hizmetlere ilişkin özel hükümler saklıdır.",
+   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+  },
+  {
+   "doc_id": "4857",
+   "article": "41",
+   "key": "4857:41",
+   "law": "4857 sayılı İş Kanunu",
+   "title": "Fazla çalışma ücreti",
+   "heading": "4857 sayılı İş Kanunu › ÜÇÜNCÜ BÖLÜM – Ücret › Madde 41 – Fazla çalışma ücreti",
+   "citation": "4857 sayılı Kanun md. 41/1-11",
+   "paragraphs": [
+    {
+     "number": 1,
+     "text": "Ülkenin genel yararları yahut işin niteliği veya üretimin artırılması gibi nedenlerle fazla çalışma yapılabilir. Fazla çalışma, Kanunda yazılı koşullar çerçevesinde, haftalık kırkbeş saati aşan çalışmalardır. 63 üncü madde hükmüne göre denkleştirme esasının uygulandığı hallerde, işçinin haftalık ortalama çalışma süresi, normal haftalık iş süresini aşmamak koşulu ile, bazı haftalarda toplam kırkbeş saati aşsa dahi bu çalışmalar fazla çalışma sayılmaz."
+    },
+    {
+     "number": 2,
+     "text": "Her bir saat fazla çalışma için verilecek ücret normal çalışma ücretinin saat başına düşen miktarının yüzde elli yükseltilmesi suretiyle ödenir."
+    },
+    {
+     "number": 3,
+     "text": "Haftalık çalışma süresinin sözleşmelerle kırkbeş saatin altında belirlendiği durumlarda yukarıda belirtilen esaslar dahilinde uygulanan ortalama haftalık çalışma süresini aşan ve kırkbeş saate kadar yapılan çalışmalar fazla sürelerle çalışmalardır. Fazla sürelerle çalışmalarda, her bir saat fazla çalışma için verilecek ücret normal çalışma ücretinin saat başına düşen miktarının yüzde yirmibeş yükseltilmesiyle ödenir."
+    },
+    {
+     "number": 4,
+     "text": "Fazla çalışma veya fazla sürelerle çalışma yapan işçi isterse, bu çalışmalar karşılığı zamlı ücret yerine, fazla çalıştığı her saat karşılığında bir saat otuz dakikayı, fazla sürelerle çalıştığı her saat karşılığında bir saat onbeş dakikayı serbest zaman olarak kullanabilir."
+    },
+    {
+     "number": 5,
+     "text": "İşçi hak ettiği serbest zamanı altı ay zarfında, çalışma süreleri içinde ve ücretinde bir kesinti olmadan kullanır."
+    },
+    {
+     "number": 6,
+     "text": "63 üncü maddenin son fıkrasında yazılı sağlık nedenlerine dayanan kısa veya sınırlı süreli işlerde ve 69 uncu maddede belirtilen gece çalışmasında fazla çalışma yapılamaz."
+    },
+    {
+     "number": 7,
+     "text": "Fazla saatlerle çalışmak için işçinin onayının alınması gerekir."
+    },
+    {
+     "number": 8,
+     "text": "Fazla çalışma süresinin toplamı bir yılda ikiyüzyetmiş saatten fazla olamaz."
+    },
+    {
+     "number": 9,
+     "text": "(Ek fıkra: 10/9/2014-6552/4 md.) Bu Kanunun 42 nci ve 43 üncü maddelerinde sayılan hâller dışında yer altında maden işlerinde çalışan işçilere fazla çalışma yaptırılamaz."
+    },
+    {
+     "number": 10,
+     "text": "(Ek fıkra: 10/9/2014-6552/4 md.) Yer altında maden işlerinde çalışan işçilere, bu Kanunun 42 nci ve 43 üncü maddelerinde sayılan hâllerde haftalık otuz yedi buçuk saati aşan her bir saat fazla çalışma için verilecek ücret, normal çalışma ücretinin saat başına düşen miktarının yüzde yüzden az olmamak üzere arttırılması suretiyle ödenir."
+    },
+    {
+     "number": 11,
+     "text": "Fazla çalışma ve fazla sürelerle çalışmaların ne şekilde uygulanacağı çıkarılacak yönetmelikte gösterilir."
+    }
+   ],
+   "text": "Ülkenin genel yararları yahut işin niteliği veya üretimin artırılması gibi nedenlerle fazla çalışma yapılabilir. Fazla çalışma, Kanunda yazılı koşullar çerçevesinde, haftalık kırkbeş saati aşan çalışmalardır. 63 üncü madde hükmüne göre denkleştirme esasının uygulandığı hallerde, işçinin haftalık ortalama çalışma süresi, normal haftalık iş süresini aşmamak koşulu ile, bazı haftalarda toplam kırkbeş saati aşsa dahi bu çalışmalar fazla çalışma sayılmaz.\nHer bir saat fazla çalışma için verilecek ücret normal çalışma ücretinin saat başına düşen miktarının yüzde elli yükseltilmesi suretiyle ödenir.\nHaftalık çalışma süresinin sözleşmelerle kırkbeş saatin altında belirlendiği durumlarda yukarıda belirtilen esaslar dahilinde uygulanan ortalama haftalık çalışma süresini aşan ve kırkbeş saate kadar yapılan çalışmalar fazla sürelerle çalışmalardır. Fazla sürelerle çalışmalarda, her bir saat fazla çalışma için verilecek ücret normal çalışma ücretinin saat başına düşen miktarının yüzde yirmibeş yükseltilmesiyle ödenir.\nFazla çalışma veya fazla sürelerle çalışma yapan işçi isterse, bu çalışmalar karşılığı zamlı ücret yerine, fazla çalıştığı her saat karşılığında bir saat otuz dakikayı, fazla sürelerle çalıştığı her saat karşılığında bir saat onbeş dakikayı serbest zaman olarak kullanabilir.\nİşçi hak ettiği serbest zamanı altı ay zarfında, çalışma süreleri içinde ve ücretinde bir kesinti olmadan kullanır.\n63 üncü maddenin son fıkrasında yazılı sağlık nedenlerine dayanan kısa veya sınırlı süreli işlerde ve 69 uncu maddede belirtilen gece çalışmasında fazla çalışma yapılamaz.\nFazla saatlerle çalışmak için işçinin onayının alınması gerekir.\nFazla çalışma süresinin toplamı bir yılda ikiyüzyetmiş saatten fazla olamaz.\n(Ek fıkra: 10/9/2014-6552/4 md.) Bu Kanunun 42 nci ve 43 üncü maddelerinde sayılan hâller dışında yer altında maden işlerinde çalışan işçilere fazla çalışma yaptırılamaz.\n(Ek fıkra: 10/9/2014-6552/4 md.) Yer altında maden işlerinde çalışan işçilere, bu Kanunun 42 nci ve 43 üncü maddelerinde sayılan hâllerde haftalık otuz yedi buçuk saati aşan her bir saat fazla çalışma için verilecek ücret, normal çalışma ücretinin saat başına düşen miktarının yüzde yüzden az olmamak üzere arttırılması suretiyle ödenir.\nFazla çalışma ve fazla sürelerle çalışmaların ne şekilde uygulanacağı çıkarılacak yönetmelikte gösterilir.",
+   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+  },
+  {
+   "doc_id": "4857",
+   "article": "53",
+   "key": "4857:53",
+   "law": "4857 sayılı İş Kanunu",
+   "title": "Yıllık ücretli izin hakkı ve izin süreleri",
+   "heading": "4857 sayılı İş Kanunu › ÜÇÜNCÜ BÖLÜM – Ücret › Madde 53 – Yıllık ücretli izin hakkı ve izin süreleri",
+   "citation": "4857 sayılı Kanun md. 53/1-7",
+   "paragraphs": [
+    {
+     "number": 1,
+     "text": "İşyerinde işe başladığı günden itibaren, deneme süresi de içinde olmak üzere, en az bir yıl çalışmış olan işçilere yıllık ücretli izin verilir."
+    },
+    {
+     "number": 2,
+     "text": "Yıllık ücretli izin hakkından vazgeçilemez."
+    },
+    {
+     "number": 3,
+     "text": "Niteliklerinden ötürü bir yıldan az süren mevsimlik veya kampanya işlerinde çalışanlara bu Kanunun yıllık ücretli izinlere ilişkin hükümleri uygulanmaz."
+    },
+    {
+     "number": 4,
+     "text": "İşçilere verilecek yıllık ücretli izin süresi, hizmet süresi;\na) Bir yıldan beş yıla kadar (beş yıl dahil) olanlara ondört günden,\nb) Beş yıldan fazla onbeş yıldan az olanlara yirmi günden,\nc) Onbeş yıl (dahil) ve daha fazla olanlara yirmialtı günden,"
+    },
+    {
+     "number": 5,
+     "text": "Az olamaz. (Ek cümle: 10/9/2014-6552/5 md.) Yer altı işlerinde çalışan işçilerin yıllık ücretli izin süreleri dörder gün arttırılarak uygulanır."
+    },
+    {
+     "number": 6,
+     "text": "Ancak onsekiz ve daha küçük yaştaki işçilerle elli ve daha yukarı yaştaki işçilere verilecek yıllık ücretli izin süresi yirmi günden az olamaz."
+    },
+    {
+     "number": 7,
+     "text": "Yıllık izin süreleri iş sözleşmeleri ve toplu iş sözleşmeleri ile artırılabilir."
+    }
+   ],
+   "text": "İşyerinde işe başladığı günden itibaren, deneme süresi de içinde olmak üzere, en az bir yıl çalışmış olan işçilere yıllık ücretli izin verilir.\nYıllık ücretli izin hakkından vazgeçilemez.\nNiteliklerinden ötürü bir yıldan az süren mevsimlik veya kampanya işlerinde çalışanlara bu Kanunun yıllık ücretli izinlere ilişkin hükümleri uygulanmaz.\nİşçilere verilecek yıllık ücretli izin süresi, hizmet süresi;\na) Bir yıldan beş yıla kadar (beş yıl dahil) olanlara ondört günden,\nb) Beş yıldan fazla onbeş yıldan az olanlara yirmi günden,\nc) Onbeş yıl (dahil) ve daha fazla olanlara yirmialtı günden,\nAz olamaz. (Ek cümle: 10/9/2014-6552/5 md.) Yer altı işlerinde çalışan işçilerin yıllık ücretli izin süreleri dörder gün arttırılarak uygulanır.\nAncak onsekiz ve daha küçük yaştaki işçilerle elli ve daha yukarı yaştaki işçilere verilecek yıllık ücretli izin süresi yirmi günden az olamaz.\nYıllık izin süreleri iş sözleşmeleri ve toplu iş sözleşmeleri ile artırılabilir.",
+   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+  },
+  {
+   "doc_id": "4857",
+   "article": "63",
+   "key": "4857:63",
+   "law": "4857 sayılı İş Kanunu",
+   "title": "Çalışma süresi",
+   "heading": "4857 sayılı İş Kanunu › DÖRDÜNCÜ BÖLÜM – İşin Düzenlenmesi › Madde 63 – Çalışma süresi",
+   "citation": "4857 sayılı Kanun md. 63/1-4",
+   "paragraphs": [
+    {
+     "number": 1,
+     "text": "Genel bakımdan çalışma süresi haftada en çok kırkbeş saattir. Aksi kararlaştırılmamışsa bu süre, işyerlerinde haftanın çalışılan günlerine eşit ölçüde bölünerek uygulanır. (Ek cümle: 10/9/2014-6552/7 md.; Değişik cümle: 4/4/2015-6645/36 md.) Yer altı maden işlerinde çalışan işçilerin çalışma süresi; günde en çok yedi buçuk, haftada en çok otuz yedi buçuk saattir."
+    },
+    {
+     "number": 2,
+     "text": "Tarafların anlaşması ile haftalık normal çalışma süresi, işyerlerinde haftanın çalışılan günlerine, günde onbir saati aşmamak koşulu ile farklı şekilde dağıtılabilir. Bu halde, iki aylık süre içinde işçinin haftalık ortalama çalışma süresi, normal haftalık çalışma süresini aşamaz. Denkleştirme süresi toplu iş sözleşmeleri ile dört aya kadar artırılabilir. (Ek cümle: 6/5/2016-6715/3 md.) Turizm sektöründe dört aylık süre içinde işçinin haftalık ortalama çalışma süresi, normal haftalık çalışma süresini aşamaz; denkleştirme süresi toplu iş sözleşmeleri ile altı aya kadar artırılabilir."
+    },
+    {
+     "number": 3,
+     "text": "Çalışma sürelerinin yukarıdaki esaslar çerçevesinde uygulama şekilleri, Çalışma ve Sosyal Güvenlik Bakanlığı tarafından hazırlanacak bir yönetmelikle düzenlenir."
+    },
+    {
+     "number": 4,
+     "text": "(Mülga dördüncü fıkra: 20/6/2012-6331/37 md.)"
+    }
+   ],
+   "text": "Genel bakımdan çalışma süresi haftada en çok kırkbeş saattir. Aksi kararlaştırılmamışsa bu süre, işyerlerinde haftanın çalışılan günlerine eşit ölçüde bölünerek uygulanır. (Ek cümle: 10/9/2014-6552/7 md.; Değişik cümle: 4/4/2015-6645/36 md.) Yer altı maden işlerinde çalışan işçilerin çalışma süresi; günde en çok yedi buçuk, haftada en çok otuz yedi buçuk saattir.\nTarafların anlaşması ile haftalık normal çalışma süresi, işyerlerinde haftanın çalışılan günlerine, günde onbir saati aşmamak koşulu ile farklı şekilde dağıtılabilir. Bu halde, iki aylık süre içinde işçinin haftalık ortalama çalışma süresi, normal haftalık çalışma süresini aşamaz. Denkleştirme süresi toplu iş sözleşmeleri ile dört aya kadar artırılabilir. (Ek cümle: 6/5/2016-6715/3 md.) Turizm sektöründe dört aylık süre içinde işçinin haftalık ortalama çalışma süresi, normal haftalık çalışma süresini aşamaz; denkleştirme süresi toplu iş sözleşmeleri ile altı aya kadar artırılabilir.\nÇalışma sürelerinin yukarıdaki esaslar çerçevesinde uygulama şekilleri, Çalışma ve Sosyal Güvenlik Bakanlığı tarafından hazırlanacak bir yönetmelikle düzenlenir.\n(Mülga dördüncü fıkra: 20/6/2012-6331/37 md.)",
+   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+  },
+  {
+   "doc_id": "4857",
+   "article": "69",
+   "key": "4857:69",
+   "law": "4857 sayılı İş Kanunu",
+   "title": "Gece süresi ve gece çalışmaları",
+   "heading": "4857 sayılı İş Kanunu › DÖRDÜNCÜ BÖLÜM – İşin Düzenlenmesi › Madde 69 – Gece süresi ve gece çalışmaları",
+   "citation": "4857 sayılı Kanun md. 69/1-8",
+   "paragraphs": [
+    {
+     "number": 1,
+     "text": "Çalışma hayatında \"gece\" en geç saat 20.00'de başlayarak en erken saat 06.00'ya kadar geçen ve her halde en fazla onbir saat süren dönemdir."
+    },
+    {
+     "number": 2,
+     "text": "Bazı işlerin niteliğine ve gereğine göre yahut yurdun bazı bölgelerinin özellikleri bakımından, çalışma hayatına ilişkin \"gece\" başlangıcının daha geriye alınması veya yaz ve kış saatlerinin ayarlanması, yahut gün döneminin başlama ve bitme saatlerinin belirtilmesi suretiyle birinci fıkradaki hükmün uygulama şekillerini tespit etmek yahut bazı gece çalışmalarına herhangi bir oranda fazla ücret ödenmesi usulünü koymak veyahut gece işletilmelerinde ekonomik bir zorunluluk bulunmayan işyerlerinde işçilerin gece çalışmalarını yasak etmek üzere yönetmelikler çıkartılabilir."
+    },
+    {
+     "number": 3,
+     "text": "İşçilerin gece çalışmaları yedibuçuk saati geçemez. (Ek cümle: 4/4/2015-6645/37 md.) Ancak, turizm, özel güvenlik, sağlık hizmeti ve 30/5/2013 tarihli ve 6491 sayılı Türk Petrol Kanunu uyarınca petrol araştırma, arama ve sondaj faaliyetleri kapsamında yürütülen işlerde işçinin yazılı onayının alınması şartıyla yedi buçuk saatin üzerinde gece çalışması yaptırılabilir."
+    },
+    {
+     "number": 4,
+     "text": "(Mülga dördüncü fıkra: 20/6/2012-6331/37 md.)"
+    },
+    {
+     "number": 5,
+     "text": "(Mülga beşinci fıkra: 20/6/2012-6331/37 md.)"
+    },
+    {
+     "number": 6,
+     "text": "(Mülga altıncı fıkra: 20/6/2012-6331/37 md.)"
+    },
+    {
+     "number": 7,
+     "text": "Gece ve gündüz işletilen ve nöbetleşe işçi postaları kullanılan işlerde, bir çalışma haftası gece çalıştırılan işçilerin, ondan sonra gelen ikinci çalışma haftası gündüz çalıştırılmaları suretiyle postalar sıraya konur. Gece ve gündüz postalarında iki haftalık nöbetleşme esası da uygulanabilir."
+    },
+    {
+     "number": 8,
+     "text": "Postası değiştirilecek işçi kesintisiz en az onbir saat dinlendirilmeden diğer postada çalıştırılamaz."
+    }
+   ],
+   "text": "Çalışma hayatında \"gece\" en geç saat 20.00'de başlayarak en erken saat 06.00'ya kadar geçen ve her halde en fazla onbir saat süren dönemdir.\nBazı işlerin niteliğine ve gereğine göre yahut yurdun bazı bölgelerinin özellikleri bakımından, çalışma hayatına ilişkin \"gece\" başlangıcının daha geriye alınması veya yaz ve kış saatlerinin ayarlanması, yahut gün döneminin başlama ve bitme saatlerinin belirtilmesi suretiyle birinci fıkradaki hükmün uygulama şekillerini tespit etmek yahut bazı gece çalışmalarına herhangi bir oranda fazla ücret ödenmesi usulünü koymak veyahut gece işletilmelerinde ekonomik bir zorunluluk bulunmayan işyerlerinde işçilerin gece çalışmalarını yasak etmek üzere yönetmelikler çıkartılabilir.\nİşçilerin gece çalışmaları yedibuçuk saati geçemez. (Ek cümle: 4/4/2015-6645/37 md.) Ancak, turizm, özel güvenlik, sağlık hizmeti ve 30/5/2013 tarihli ve 6491 sayılı Türk Petrol Kanunu uyarınca petrol araştırma, arama ve sondaj faaliyetleri kapsamında yürütülen işlerde işçinin yazılı onayının alınması şartıyla yedi buçuk saatin üzerinde gece çalışması yaptırılabilir.\n(Mülga dördüncü fıkra: 20/6/2012-6331/37 md.)\n(Mülga beşinci fıkra: 20/6/2012-6331/37 md.)\n(Mülga altıncı fıkra: 20/6/2012-6331/37 md.)\nGece ve gündüz işletilen ve nöbetleşe işçi postaları kullanılan işlerde, bir çalışma haftası gece çalıştırılan işçilerin, ondan sonra gelen ikinci çalışma haftası gündüz çalıştırılmaları suretiyle postalar sıraya konur. Gece ve gündüz postalarında iki haftalık nöbetleşme esası da uygulanabilir.\nPostası değiştirilecek işçi kesintisiz en az onbir saat dinlendirilmeden diğer postada çalıştırılamaz.",
+   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+  },
+  {
+   "doc_id": "6698",
+   "article": "5",
+   "key": "6698:5",
+   "law": "6698 sayılı Kişisel Verilerin Korunması Kanunu",
+   "title": "Kişisel verilerin işlenme şartları",
+   "heading": "6698 sayılı Kişisel Verilerin Korunması Kanunu › İKİNCİ BÖLÜM – Kişisel Verilerin İşlenmesi › Madde 5 – Kişisel verilerin işlenme şartları",
+   "citation": "6698 sayılı Kanun md. 5/1-2",
+   "paragraphs": [
+    {
+     "number": 1,
+     "text": "(1) Kişisel veriler ilgili kişinin açık rızası olmaksızın işlenemez."
+    },
+    {
+     "number": 2,
+     "text": "(2) Aşağıdaki şartlardan birinin varlığı hâlinde, ilgili kişinin açık rızası aranmaksızın kişisel verilerinin işlenmesi mümkündür:\na) Kanunlarda açıkça öngörülmesi.\nb) Fiili imkânsızlık nedeniyle rızasını açıklayamayacak durumda bulunan veya rızasına hukuki geçerlilik tanınmayan kişinin kendisinin ya da bir başkasının hayatı veya beden bütünlüğünün korunması için zorunlu olması.\nc) Bir sözleşmenin kurulması veya ifasıyla doğrudan doğruya ilgili olması kaydıyla, sözleşmenin taraflarına ait kişisel verilerin işlenmesinin gerekli olması.\nç) Veri sorumlusunun hukuki yükümlülüğünü yerine getirebilmesi için zorunlu olması.\nd) İlgili kişinin kendisi tarafından alenileştirilmiş olması.\ne) Bir hakkın tesisi, kullanılması veya korunması için veri işlemenin zorunlu olması.\nf) İlgili kişinin temel hak ve özgürlüklerine zarar vermemek kaydıyla, veri sorumlusunun meşru menfaatleri için veri işlenmesinin zorunlu olması."
+    }
+   ],
+   "text": "(1) Kişisel veriler ilgili kişinin açık rızası olmaksızın işlenemez.\n(2) Aşağıdaki şartlardan birinin varlığı hâlinde, ilgili kişinin açık rızası aranmaksızın kişisel verilerinin işlenmesi mümkündür:\na) Kanunlarda açıkça öngörülmesi.\nb) Fiili imkânsızlık nedeniyle rızasını açıklayamayacak durumda bulunan veya rızasına hukuki geçerlilik tanınmayan kişinin kendisinin ya da bir başkasının hayatı veya beden bütünlüğünün korunması için zorunlu olması.\nc) Bir sözleşmenin kurulması veya ifasıyla doğrudan doğruya ilgili olması kaydıyla, sözleşmenin taraflarına ait kişisel verilerin işlenmesinin gerekli olması.\nç) Veri sorumlusunun hukuki yükümlülüğünü yerine getirebilmesi için zorunlu olması.\nd) İlgili kişinin kendisi tarafından alenileştirilmiş olması.\ne) Bir hakkın tesisi, kullanılması veya korunması için veri işlemenin zorunlu olması.\nf) İlgili kişinin temel hak ve özgürlüklerine zarar vermemek kaydıyla, veri sorumlusunun meşru menfaatleri için veri işlenmesinin zorunlu olması.",
+   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6698&MevzuatTur=1&MevzuatTertip=5"
+  },
+  {
+   "doc_id": "6698",
+   "article": "6",
+   "key": "6698:6",
+   "law": "6698 sayılı Kişisel Verilerin Korunması Kanunu",
+   "title": "Özel nitelikli kişisel verilerin işlenme şartları",
+   "heading": "6698 sayılı Kişisel Verilerin Korunması Kanunu › İKİNCİ BÖLÜM – Kişisel Verilerin İşlenmesi › Madde 6 – Özel nitelikli kişisel verilerin işlenme şartları",
+   "citation": "6698 sayılı Kanun md. 6/1-4",
+   "paragraphs": [
+    {
+     "number": 1,
+     "text": "(1) Kişilerin ırkı, etnik kökeni, siyasi düşüncesi, felsefi inancı, dini, mezhebi veya diğer inançları, kılık ve kıyafeti, dernek, vakıf ya da sendika üyeliği, sağlığı, cinsel hayatı, ceza mahkûmiyeti ve güvenlik tedbirleriyle ilgili verileri ile biyometrik ve genetik verileri özel nitelikli kişisel veridir."
+    },
+    {
+     "number": 2,
+     "text": "(2) (Mülga:2/3/2024-7499/33 md.)"
+    },
+    {
+     "number": 3,
+     "text": "(3) (Değişik:2/3/2024-7499/33 md.) Özel nitelikli kişisel verilerin işlenmesi yasaktır. Ancak bu verilerin işlenmesi;\na) İlgili kişinin açık rızasının olması,\nb) Kanunlarda açıkça öngörülmesi,\nc) Fiili imkânsızlık nedeniyle rızasını açıklayamayacak durumda bulunan veya rızasına hukuki geçerlilik tanınmayan kişinin, kendisinin ya da bir başkasının hayatı veya beden bütünlüğünün korunması için zorunlu olması,\nç) İlgili kişinin alenileştirdiği kişisel verilere ilişkin ve alenileştirme iradesine uygun olması,\nd) Bir hakkın tesisi, kullanılması veya korunması için zorunlu olması,\ne) Sır saklama yükümlülüğü altında bulunan kişiler veya yetkili kurum ve kuruluşlarca, kamu sağlığının korunması, koruyucu hekimlik, tıbbi teşhis, tedavi ve bakım hizmetlerinin yürütülmesi ile sağlık hizmetlerinin planlanması, yönetimi ve finansmanı amacıyla gerekli olması,\nf) İstihdam, iş sağlığı ve güvenliği, sosyal güvenlik, sosyal hizmetler ve sosyal yardım alanlarındaki hukuki yükümlülüklerin yerine getirilmesi için zorunlu olması,\ng) Siyasi, felsefi, dini veya sendikal amaçlarla kurulan vakıf, dernek ve diğer kâr amacı gütmeyen kuruluş ya da oluşumların, tâbi oldukları mevzuata ve amaçlarına uygun olmak, faaliyet alanlarıyla sınırlı olmak ve üçüncü kişilere açıklanmamak kaydıyla; mevcut veya eski üyelerine ve mensuplarına veyahut bu kuruluş ve oluşumlarla düzenli olarak temasta olan kişilere yönelik olması,\nhalinde mümkündür."
+    },
+    {
+     "number": 4,
+     "text": "(4) Özel nitelikli kişisel verilerin işlenmesinde, ayrıca Kurul tarafından belirlenen yeterli önlemlerin alınması şarttır."
+    }
+   ],
+   "text": "(1) Kişilerin ırkı, etnik kökeni, siyasi düşüncesi, felsefi inancı, dini, mezhebi veya diğer inançları, kılık ve kıyafeti, dernek, vakıf ya da sendika üyeliği, sağlığı, cinsel hayatı, ceza mahkûmiyeti ve güvenlik tedbirleriyle ilgili verileri ile biyometrik ve genetik verileri özel nitelikli kişisel veridir.\n(2) (Mülga:2/3/2024-7499/33 md.)\n(3) (Değişik:2/3/2024-7499/33 md.) Özel nitelikli kişisel verilerin işlenmesi yasaktır. Ancak bu verilerin işlenmesi;\na) İlgili kişinin açık rızasının olması,\nb) Kanunlarda açıkça öngörülmesi,\nc) Fiili imkânsızlık nedeniyle rızasını açıklayamayacak durumda bulunan veya rızasına hukuki geçerlilik tanınmayan kişinin, kendisinin ya da bir başkasının hayatı veya beden bütünlüğünün korunması için zorunlu olması,\nç) İlgili kişinin alenileştirdiği kişisel verilere ilişkin ve alenileştirme iradesine uygun olması,\nd) Bir hakkın tesisi, kullanılması veya korunması için zorunlu olması,\ne) Sır saklama yükümlülüğü altında bulunan kişiler veya yetkili kurum ve kuruluşlarca, kamu sağlığının korunması, koruyucu hekimlik, tıbbi teşhis, tedavi ve bakım hizmetlerinin yürütülmesi ile sağlık hizmetlerinin planlanması, yönetimi ve finansmanı amacıyla gerekli olması,\nf) İstihdam, iş sağlığı ve güvenliği, sosyal güvenlik, sosyal hizmetler ve sosyal yardım alanlarındaki hukuki yükümlülüklerin yerine getirilmesi için zorunlu olması,\ng) Siyasi, felsefi, dini veya sendikal amaçlarla kurulan vakıf, dernek ve diğer kâr amacı gütmeyen kuruluş ya da oluşumların, tâbi oldukları mevzuata ve amaçlarına uygun olmak, faaliyet alanlarıyla sınırlı olmak ve üçüncü kişilere açıklanmamak kaydıyla; mevcut veya eski üyelerine ve mensuplarına veyahut bu kuruluş ve oluşumlarla düzenli olarak temasta olan kişilere yönelik olması,\nhalinde mümkündür.\n(4) Özel nitelikli kişisel verilerin işlenmesinde, ayrıca Kurul tarafından belirlenen yeterli önlemlerin alınması şarttır.",
+   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6698&MevzuatTur=1&MevzuatTertip=5"
+  },
+  {
+   "doc_id": "6698",
+   "article": "9",
+   "key": "6698:9",
+   "law": "6698 sayılı Kişisel Verilerin Korunması Kanunu",
+   "title": "Kişisel verilerin yurt dışına aktarılması",
+   "heading": "6698 sayılı Kişisel Verilerin Korunması Kanunu › İKİNCİ BÖLÜM – Kişisel Verilerin İşlenmesi › Madde 9 – Kişisel verilerin yurt dışına aktarılması",
+   "citation": "6698 sayılı Kanun md. 9/1-11",
+   "paragraphs": [
+    {
+     "number": 1,
+     "text": "(Değişik:2/3/2024-7499/34 md.) (1) Kişisel veriler, 5 inci ve 6 ncı maddelerde belirtilen şartlardan birinin varlığı ve aktarımın yapılacağı ülke, ülke içerisindeki sektörler veya uluslararası kuruluşlar hakkında yeterlilik kararı bulunması halinde, veri sorumluları ve veri işleyenler tarafından yurt dışına aktarılabilir."
+    },
+    {
+     "number": 2,
+     "text": "(2) Yeterlilik kararı, Kurul tarafından verilir ve Resmî Gazete’de yayımlanır. Kurul, ihtiyaç duyması halinde ilgili kurum ve kuruluşların görüşünü alır. Yeterlilik kararı, en geç dört yılda bir değerlendirilir. Kurul, değerlendirme sonucunda veya gerekli gördüğü diğer hallerde, yeterlilik kararını ileriye etkili olmak üzere değiştirebilir, askıya alabilir veya kaldırabilir."
+    },
+    {
+     "number": 3,
+     "text": "(3) Yeterlilik kararı verilirken öncelikle aşağıdaki hususlar dikkate alınır:\na) Kişisel verilerin aktarılacağı ülke, ülke içerisindeki sektörler veya uluslararası kuruluşlar ile Türkiye arasında kişisel veri aktarımına ilişkin karşılıklılık durumu.\nb) Kişisel verilerin aktarılacağı ülkenin ilgili mevzuatı ve uygulaması ile kişisel verilerin aktarılacağı uluslararası kuruluşun tâbi olduğu kurallar.\nc) Kişisel verilerin aktarılacağı ülkede veya uluslararası kuruluşun tâbi olduğu bağımsız ve etkin bir veri koruma kurumunun varlığı ile idari ve adli başvuru yollarının bulunması.\nç) Kişisel verilerin aktarılacağı ülkenin veya uluslararası kuruluşun, kişisel verilerin korunmasıyla ilgili uluslararası sözleşmelere taraf veya uluslararası kuruluşlara üye olma durumu.\nd) Kişisel verilerin aktarılacağı ülkenin veya uluslararası kuruluşun, Türkiye’nin üye olduğu küresel veya bölgesel kuruluşlara üye olma durumu.\ne) Türkiye’nin taraf olduğu uluslararası sözleşmeler."
+    },
+    {
+     "number": 4,
+     "text": "(4) Kişisel veriler, yeterlilik kararının bulunmaması durumunda, 5 inci ve 6 ncı maddelerde belirtilen şartlardan birinin varlığı, ilgili kişinin aktarımın yapılacağı ülkede de haklarını kullanma ve etkili kanun yollarına başvurma imkânının bulunması kaydıyla, aşağıda belirtilen uygun güvencelerden birinin taraflarca sağlanması halinde veri sorumluları ve veri işleyenler tarafından yurt dışına aktarılabilir:\na) Yurt dışındaki kamu kurum ve kuruluşları veya uluslararası kuruluşlar ile Türkiye’deki kamu kurum ve kuruluşları veya kamu kurumu niteliğindeki meslek kuruluşları arasında yapılan uluslararası sözleşme niteliğinde olmayan anlaşmanın varlığı ve Kurul tarafından aktarıma izin verilmesi.\nb) Ortak ekonomik faaliyette bulunan teşebbüs grubu bünyesindeki şirketlerin uymakla yükümlü oldukları, kişisel verilerin korunmasına ilişkin hükümler ihtiva eden ve Kurul tarafından onaylanan bağlayıcı şirket kurallarının varlığı.\nc) Kurul tarafından ilan edilen, veri kategorileri, veri aktarımının amaçları, alıcı ve alıcı grupları, veri alıcısı tarafından alınacak teknik ve idari tedbirler, özel nitelikli kişisel veriler için alınan ek önlemler gibi hususları ihtiva eden standart sözleşmenin varlığı.\nç) Yeterli korumayı sağlayacak hükümlerin yer aldığı yazılı bir taahhütnamenin varlığı ve Kurul tarafından aktarıma izin verilmesi."
+    },
+    {
+     "number": 5,
+     "text": "(5) Standart sözleşme, imzalanmasından itibaren beş iş günü içinde veri sorumlusu veya veri işleyen tarafından Kuruma bildirilir."
+    },
+    {
+     "number": 6,
+     "text": "(6) Veri sorumluları ve veri işleyenler, yeterlilik kararının bulunmaması ve dördüncü fıkrada öngörülen uygun güvencelerden herhangi birinin sağlanamaması durumunda, arızi olmak kaydıyla sadece aşağıdaki hallerden birinin varlığı halinde yurt dışına kişisel veri aktarabilir:\na) İlgili kişinin, muhtemel riskler hakkında bilgilendirilmesi kaydıyla, aktarıma açık rıza vermesi.\nb) Aktarımın, ilgili kişi ile veri sorumlusu arasındaki bir sözleşmenin ifası veya ilgili kişinin talebi üzerine alınan sözleşme öncesi tedbirlerin uygulanması için zorunlu olması.\nc) Aktarımın, ilgili kişi yararına veri sorumlusu ve diğer bir gerçek veya tüzel kişi arasında yapılacak bir sözleşmenin kurulması veya ifası için zorunlu olması.\nç) Aktarımın üstün bir kamu yararı için zorunlu olması.\nd) Bir hakkın tesisi, kullanılması veya korunması için kişisel verilerin aktarılmasının zorunlu olması.\ne) Fiili imkânsızlık nedeniyle rızasını açıklayamayacak durumda bulunan veya rızasına hukuki geçerlilik tanınmayan kişinin kendisinin ya da bir başkasının hayatı veya beden bütünlüğünün korunması için kişisel verilerin aktarılmasının zorunlu olması.\nf) Kamuya veya meşru menfaati bulunan kişilere açık olan bir sicilden, ilgili mevzuatta sicile erişmek için gereken şartların sağlanması ve meşru menfaati olan kişinin talep etmesi kaydıyla aktarım yapılması."
+    },
+    {
+     "number": 7,
+     "text": "(7) Altıncı fıkranın (a), (b) ve (c) bentleri, kamu kurum ve kuruluşlarının kamu hukukuna tâbi faaliyetlerine uygulanmaz."
+    },
+    {
+     "number": 8,
+     "text": "(8) Veri sorumlusu ve veri işleyenler tarafından, yurt dışına aktarılan kişisel verilerin sonraki aktarımları ve uluslararası kuruluşlara aktarımlar bakımından da bu Kanunda yer alan güvenceler sağlanır ve bu madde hükümleri uygulanır."
+    },
+    {
+     "number": 9,
+     "text": "(9) Kişisel veriler, uluslararası sözleşme hükümleri saklı kalmak üzere, Türkiye’nin veya ilgili kişinin menfaatinin ciddi bir şekilde zarar göreceği durumlarda, ancak ilgili kamu kurum veya kuruluşunun görüşü alınarak Kurulun izniyle yurt dışına aktarılabilir."
+    },
+    {
+     "number": 10,
+     "text": "(10) Kişisel verilerin yurt dışına aktarılmasına ilişkin diğer kanunlarda yer alan hükümler saklıdır."
+    },
+    {
+     "number": 11,
+     "text": "(11) Bu maddenin uygulanmasına ilişkin usul ve esaslar yönetmelikle düzenlenir."
+    }
+   ],
+   "text": "(Değişik:2/3/2024-7499/34 md.) (1) Kişisel veriler, 5 inci ve 6 ncı maddelerde belirtilen şartlardan birinin varlığı ve aktarımın yapılacağı ülke, ülke içerisindeki sektörler veya uluslararası kuruluşlar hakkında yeterlilik kararı bulunması halinde, veri sorumluları ve veri işleyenler tarafından yurt dışına aktarılabilir.\n(2) Yeterlilik kararı, Kurul tarafından verilir ve Resmî Gazete’de yayımlanır. Kurul, ihtiyaç duyması halinde ilgili kurum ve kuruluşların görüşünü alır. Yeterlilik kararı, en geç dört yılda bir değerlendirilir. Kurul, değerlendirme sonucunda veya gerekli gördüğü diğer hallerde, yeterlilik kararını ileriye etkili olmak üzere değiştirebilir, askıya alabilir veya kaldırabilir.\n(3) Yeterlilik kararı verilirken öncelikle aşağıdaki hususlar dikkate alınır:\na) Kişisel verilerin aktarılacağı ülke, ülke içerisindeki sektörler veya uluslararası kuruluşlar ile Türkiye arasında kişisel veri aktarımına ilişkin karşılıklılık durumu.\nb) Kişisel verilerin aktarılacağı ülkenin ilgili mevzuatı ve uygulaması ile kişisel verilerin aktarılacağı uluslararası kuruluşun tâbi olduğu kurallar.\nc) Kişisel verilerin aktarılacağı ülkede veya uluslararası kuruluşun tâbi olduğu bağımsız ve etkin bir veri koruma kurumunun varlığı ile idari ve adli başvuru yollarının bulunması.\nç) Kişisel verilerin aktarılacağı ülkenin veya uluslararası kuruluşun, kişisel verilerin korunmasıyla ilgili uluslararası sözleşmelere taraf veya uluslararası kuruluşlara üye olma durumu.\nd) Kişisel verilerin aktarılacağı ülkenin veya uluslararası kuruluşun, Türkiye’nin üye olduğu küresel veya bölgesel kuruluşlara üye olma durumu.\ne) Türkiye’nin taraf olduğu uluslararası sözleşmeler.\n(4) Kişisel veriler, yeterlilik kararının bulunmaması durumunda, 5 inci ve 6 ncı maddelerde belirtilen şartlardan birinin varlığı, ilgili kişinin aktarımın yapılacağı ülkede de haklarını kullanma ve etkili kanun yollarına başvurma imkânının bulunması kaydıyla, aşağıda belirtilen uygun güvencelerden birinin taraflarca sağlanması halinde veri sorumluları ve veri işleyenler tarafından yurt dışına aktarılabilir:\na) Yurt dışındaki kamu kurum ve kuruluşları veya uluslararası kuruluşlar ile Türkiye’deki kamu kurum ve kuruluşları veya kamu kurumu niteliğindeki meslek kuruluşları arasında yapılan uluslararası sözleşme niteliğinde olmayan anlaşmanın varlığı ve Kurul tarafından aktarıma izin verilmesi.\nb) Ortak ekonomik faaliyette bulunan teşebbüs grubu bünyesindeki şirketlerin uymakla yükümlü oldukları, kişisel verilerin korunmasına ilişkin hükümler ihtiva eden ve Kurul tarafından onaylanan bağlayıcı şirket kurallarının varlığı.\nc) Kurul tarafından ilan edilen, veri kategorileri, veri aktarımının amaçları, alıcı ve alıcı grupları, veri alıcısı tarafından alınacak teknik ve idari tedbirler, özel nitelikli kişisel veriler için alınan ek önlemler gibi hususları ihtiva eden standart sözleşmenin varlığı.\nç) Yeterli korumayı sağlayacak hükümlerin yer aldığı yazılı bir taahhütnamenin varlığı ve Kurul tarafından aktarıma izin verilmesi.\n(5) Standart sözleşme, imzalanmasından itibaren beş iş günü içinde veri sorumlusu veya veri işleyen tarafından Kuruma bildirilir.\n(6) Veri sorumluları ve veri işleyenler, yeterlilik kararının bulunmaması ve dördüncü fıkrada öngörülen uygun güvencelerden herhangi birinin sağlanamaması durumunda, arızi olmak kaydıyla sadece aşağıdaki hallerden birinin varlığı halinde yurt dışına kişisel veri aktarabilir:\na) İlgili kişinin, muhtemel riskler hakkında bilgilendirilmesi kaydıyla, aktarıma açık rıza vermesi.\nb) Aktarımın, ilgili kişi ile veri sorumlusu arasındaki bir sözleşmenin ifası veya ilgili kişinin talebi üzerine alınan sözleşme öncesi tedbirlerin uygulanması için zorunlu olması.\nc) Aktarımın, ilgili kişi yararına veri sorumlusu ve diğer bir gerçek veya tüzel kişi arasında yapılacak bir sözleşmenin kurulması veya ifası için zorunlu olması.\nç) Aktarımın üstün bir kamu yararı için zorunlu olması.\nd) Bir hakkın tesisi, kullanılması veya korunması için kişisel verilerin aktarılmasının zorunlu olması.\ne) Fiili imkânsızlık nedeniyle rızasını açıklayamayacak durumda bulunan veya rızasına hukuki geçerlilik tanınmayan kişinin kendisinin ya da bir başkasının hayatı veya beden bütünlüğünün korunması için kişisel verilerin aktarılmasının zorunlu olması.\nf) Kamuya veya meşru menfaati bulunan kişilere açık olan bir sicilden, ilgili mevzuatta sicile erişmek için gereken şartların sağlanması ve meşru menfaati olan kişinin talep etmesi kaydıyla aktarım yapılması.\n(7) Altıncı fıkranın (a), (b) ve (c) bentleri, kamu kurum ve kuruluşlarının kamu hukukuna tâbi faaliyetlerine uygulanmaz.\n(8) Veri sorumlusu ve veri işleyenler tarafından, yurt dışına aktarılan kişisel verilerin sonraki aktarımları ve uluslararası kuruluşlara aktarımlar bakımından da bu Kanunda yer alan güvenceler sağlanır ve bu madde hükümleri uygulanır.\n(9) Kişisel veriler, uluslararası sözleşme hükümleri saklı kalmak üzere, Türkiye’nin veya ilgili kişinin menfaatinin ciddi bir şekilde zarar göreceği durumlarda, ancak ilgili kamu kurum veya kuruluşunun görüşü alınarak Kurulun izniyle yurt dışına aktarılabilir.\n(10) Kişisel verilerin yurt dışına aktarılmasına ilişkin diğer kanunlarda yer alan hükümler saklıdır.\n(11) Bu maddenin uygulanmasına ilişkin usul ve esaslar yönetmelikle düzenlenir.",
+   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6698&MevzuatTur=1&MevzuatTertip=5"
+  },
+  {
+   "doc_id": "6698",
+   "article": "10",
+   "key": "6698:10",
+   "law": "6698 sayılı Kişisel Verilerin Korunması Kanunu",
+   "title": "Veri sorumlusunun aydınlatma yükümlülüğü",
+   "heading": "6698 sayılı Kişisel Verilerin Korunması Kanunu › ÜÇÜNCÜ BÖLÜM – Haklar ve Yükümlülükler › Madde 10 – Veri sorumlusunun aydınlatma yükümlülüğü",
+   "citation": "6698 sayılı Kanun md. 10/1",
+   "paragraphs": [
+    {
+     "number": 1,
+     "text": "(1) Kişisel verilerin elde edilmesi sırasında veri sorumlusu veya yetkilendirdiği kişi, ilgili kişilere;\na) Veri sorumlusunun ve varsa temsilcisinin kimliği,\nb) Kişisel verilerin hangi amaçla işleneceği,\nc) İşlenen kişisel verilerin kimlere ve hangi amaçla aktarılabileceği,\nç) Kişisel veri toplamanın yöntemi ve hukuki sebebi,\nd) 11 inci maddede sayılan diğer hakları,\nkonusunda bilgi vermekle yükümlüdür."
+    }
+   ],
+   "text": "(1) Kişisel verilerin elde edilmesi sırasında veri sorumlusu veya yetkilendirdiği kişi, ilgili kişilere;\na) Veri sorumlusunun ve varsa temsilcisinin kimliği,\nb) Kişisel verilerin hangi amaçla işleneceği,\nc) İşlenen kişisel verilerin kimlere ve hangi amaçla aktarılabileceği,\nç) Kişisel veri toplamanın yöntemi ve hukuki sebebi,\nd) 11 inci maddede sayılan diğer hakları,\nkonusunda bilgi vermekle yükümlüdür.",
+   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6698&MevzuatTur=1&MevzuatTertip=5"
+  },
+  {
+   "doc_id": "6698",
+   "article": "12",
+   "key": "6698:12",
+   "law": "6698 sayılı Kişisel Verilerin Korunması Kanunu",
+   "title": "Veri güvenliğine ilişkin yükümlülükler",
+   "heading": "6698 sayılı Kişisel Verilerin Korunması Kanunu › ÜÇÜNCÜ BÖLÜM – Haklar ve Yükümlülükler › Madde 12 – Veri güvenliğine ilişkin yükümlülükler",
+   "citation": "6698 sayılı Kanun md. 12/1-5",
+   "paragraphs": [
+    {
+     "number": 1,
+     "text": "(1) Veri sorumlusu;\na) Kişisel verilerin hukuka aykırı olarak işlenmesini önlemek,\nb) Kişisel verilere hukuka aykırı olarak erişilmesini önlemek,\nc) Kişisel verilerin muhafazasını sağlamak,\namacıyla uygun güvenlik düzeyini temin etmeye yönelik gerekli her türlü teknik ve idari tedbirleri almak zorundadır."
+    },
+    {
+     "number": 2,
+     "text": "(2) Veri sorumlusu, kişisel verilerin kendi adına başka bir gerçek veya tüzel kişi tarafından işlenmesi hâlinde, birinci fıkrada belirtilen tedbirlerin alınması hususunda bu kişilerle birlikte müştereken sorumludur."
+    },
+    {
+     "number": 3,
+     "text": "(3) Veri sorumlusu, kendi kurum veya kuruluşunda, bu Kanun hükümlerinin uygulanmasını sağlamak amacıyla gerekli denetimleri yapmak veya yaptırmak zorundadır."
+    },
+    {
+     "number": 4,
+     "text": "(4) Veri sorumluları ile veri işleyen kişiler, öğrendikleri kişisel verileri bu Kanun hükümlerine aykırı olarak başkasına açıklayamaz ve işleme amacı dışında kullanamazlar. Bu yükümlülük görevden ayrılmalarından sonra da devam eder."
+    },
+    {
+     "number": 5,
+     "text": "(5) İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir."
+    }
+   ],
+   "text": "(1) Veri sorumlusu;\na) Kişisel verilerin hukuka aykırı olarak işlenmesini önlemek,\nb) Kişisel verilere hukuka aykırı olarak erişilmesini önlemek,\nc) Kişisel verilerin muhafazasını sağlamak,\namacıyla uygun güvenlik düzeyini temin etmeye yönelik gerekli her türlü teknik ve idari tedbirleri almak zorundadır.\n(2) Veri sorumlusu, kişisel verilerin kendi adına başka bir gerçek veya tüzel kişi tarafından işlenmesi hâlinde, birinci fıkrada belirtilen tedbirlerin alınması hususunda bu kişilerle birlikte müştereken sorumludur.\n(3) Veri sorumlusu, kendi kurum veya kuruluşunda, bu Kanun hükümlerinin uygulanmasını sağlamak amacıyla gerekli denetimleri yapmak veya yaptırmak zorundadır.\n(4) Veri sorumluları ile veri işleyen kişiler, öğrendikleri kişisel verileri bu Kanun hükümlerine aykırı olarak başkasına açıklayamaz ve işleme amacı dışında kullanamazlar. Bu yükümlülük görevden ayrılmalarından sonra da devam eder.\n(5) İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Kurul, gerekmesi hâlinde bu durumu, kendi internet sitesinde ya da uygun göreceği başka bir yöntemle ilan edebilir.",
+   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6698&MevzuatTur=1&MevzuatTertip=5"
+  },
+  {
+   "doc_id": "6698",
+   "article": "13",
+   "key": "6698:13",
+   "law": "6698 sayılı Kişisel Verilerin Korunması Kanunu",
+   "title": "Veri sorumlusuna başvuru",
+   "heading": "6698 sayılı Kişisel Verilerin Korunması Kanunu › DÖRDÜNCÜ BÖLÜM – Başvuru, Şikâyet ve Veri Sorumluları Sicili › Madde 13 – Veri sorumlusuna başvuru",
+   "citation": "6698 sayılı Kanun md. 13/1-3",
+   "paragraphs": [
+    {
+     "number": 1,
+     "text": "(1) İlgili kişi, bu Kanunun uygulanmasıyla ilgili taleplerini yazılı olarak veya Kurulun belirleyeceği diğer yöntemlerle veri sorumlusuna iletir."
+    },
+    {
+     "number": 2,
+     "text": "(2) Veri sorumlusu başvuruda yer alan talepleri, talebin niteliğine göre en kısa sürede ve en geç otuz gün içinde ücretsiz olarak sonuçlandırır. Ancak, işlemin ayrıca bir maliyeti gerektirmesi hâlinde, Kurulca belirlenen tarifedeki ücret alınabilir."
+    },
+    {
+     "number": 3,
+     "text": "(3) Veri sorumlusu talebi kabul eder veya gerekçesini açıklayarak reddeder ve cevabını ilgili kişiye yazılı olarak veya elektronik ortamda bildirir. Başvuruda yer alan talebin kabul edilmesi hâlinde veri sorumlusunca gereği yerine getirilir. Başvurunun veri sorumlusunun hatasından kaynaklanması hâlinde alınan ücret ilgiliye iade edilir."
+    }
+   ],
+   "text": "(1) İlgili kişi, bu Kanunun uygulanmasıyla ilgili taleplerini yazılı olarak veya Kurulun belirleyeceği diğer yöntemlerle veri sorumlusuna iletir.\n(2) Veri sorumlusu başvuruda yer alan talepleri, talebin niteliğine göre en kısa sürede ve en geç otuz gün içinde ücretsiz olarak sonuçlandırır. Ancak, işlemin ayrıca bir maliyeti gerektirmesi hâlinde, Kurulca belirlenen tarifedeki ücret alınabilir.\n(3) Veri sorumlusu talebi kabul eder veya gerekçesini açıklayarak reddeder ve cevabını ilgili kişiye yazılı olarak veya elektronik ortamda bildirir. Başvuruda yer alan talebin kabul edilmesi hâlinde veri sorumlusunca gereği yerine getirilir. Başvurunun veri sorumlusunun hatasından kaynaklanması hâlinde alınan ücret ilgiliye iade edilir.",
+   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6698&MevzuatTur=1&MevzuatTertip=5"
+  },
+  {
+   "doc_id": "6698",
+   "article": "16",
+   "key": "6698:16",
+   "law": "6698 sayılı Kişisel Verilerin Korunması Kanunu",
+   "title": "Veri Sorumluları Sicili",
+   "heading": "6698 sayılı Kişisel Verilerin Korunması Kanunu › DÖRDÜNCÜ BÖLÜM – Başvuru, Şikâyet ve Veri Sorumluları Sicili › Madde 16 – Veri Sorumluları Sicili",
+   "citation": "6698 sayılı Kanun md. 16/1-5",
+   "paragraphs": [
+    {
+     "number": 1,
+     "text": "(1) Kurulun gözetiminde, Başkanlık tarafından kamuya açık olarak Veri Sorumluları Sicili tutulur."
+    },
+    {
+     "number": 2,
+     "text": "(2) Kişisel verileri işleyen gerçek ve tüzel kişiler, veri işlemeye başlamadan önce Veri Sorumluları Siciline kaydolmak zorundadır. Ancak, işlenen kişisel verinin niteliği, sayısı, veri işlemenin kanundan kaynaklanması veya üçüncü kişilere aktarılma durumu gibi Kurulca belirlenecek objektif kriterler göz önüne alınmak suretiyle, Kurul tarafından, Veri Sorumluları Siciline kayıt zorunluluğuna istisna getirilebilir."
+    },
+    {
+     "number": 3,
+     "text": "(3) Veri Sorumluları Siciline kayıt başvurusu aşağıdaki hususları içeren bir bildirimle yapılır:\na) Veri sorumlusu ve varsa temsilcisinin kimlik ve adres bilgileri.\nb) Kişisel verilerin hangi amaçla işleneceği.\nc) Veri konusu kişi grubu ve grupları ile bu kişilere ait veri kategorileri hakkındaki açıklamalar.\nç) Kişisel verilerin aktarılabileceği alıcı veya alıcı grupları.\nd) Yabancı ülkelere aktarımı öngörülen kişisel veriler.\ne) Kişisel veri güvenliğine ilişkin alınan tedbirler.\nf) Kişisel verilerin işlendikleri amaç için gerekli olan azami süre."
+    },
+    {
+     "number": 4,
+     "text": "(4) Üçüncü fıkra uyarınca verilen bilgilerde meydana gelen değişiklikler derhâl Başkanlığa bildirilir."
+    },
+    {
+     "number": 5,
+     "text": "(5) Veri Sorumluları Siciline ilişkin diğer usul ve esaslar yönetmelikle düzenlenir."
+    }
+   ],
+   "text": "(1) Kurulun gözetiminde, Başkanlık tarafından kamuya açık olarak Veri Sorumluları Sicili tutulur.\n(2) Kişisel verileri işleyen gerçek ve tüzel kişiler, veri işlemeye başlamadan önce Veri Sorumluları Siciline kaydolmak zorundadır. Ancak, işlenen kişisel verinin niteliği, sayısı, veri işlemenin kanundan kaynaklanması veya üçüncü kişilere aktarılma durumu gibi Kurulca belirlenecek objektif kriterler göz önüne alınmak suretiyle, Kurul tarafından, Veri Sorumluları Siciline kayıt zorunluluğuna istisna getirilebilir.\n(3) Veri Sorumluları Siciline kayıt başvurusu aşağıdaki hususları içeren bir bildirimle yapılır:\na) Veri sorumlusu ve varsa temsilcisinin kimlik ve adres bilgileri.\nb) Kişisel verilerin hangi amaçla işleneceği.\nc) Veri konusu kişi grubu ve grupları ile bu kişilere ait veri kategorileri hakkındaki açıklamalar.\nç) Kişisel verilerin aktarılabileceği alıcı veya alıcı grupları.\nd) Yabancı ülkelere aktarımı öngörülen kişisel veriler.\ne) Kişisel veri güvenliğine ilişkin alınan tedbirler.\nf) Kişisel verilerin işlendikleri amaç için gerekli olan azami süre.\n(4) Üçüncü fıkra uyarınca verilen bilgilerde meydana gelen değişiklikler derhâl Başkanlığa bildirilir.\n(5) Veri Sorumluları Siciline ilişkin diğer usul ve esaslar yönetmelikle düzenlenir.",
+   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6698&MevzuatTur=1&MevzuatTertip=5"
+  },
+  {
+   "doc_id": "2872",
+   "article": "8",
+   "key": "2872:8",
+   "law": "2872 sayılı Çevre Kanunu",
+   "title": "Kirletme yasağı",
+   "heading": "2872 sayılı Çevre Kanunu › ÜÇÜNCÜ BÖLÜM – Çevre Korunmasına İlişkin Önlemler ve Yasaklar › Madde 8 – Kirletme yasağı",
+   "citation": "2872 sayılı Kanun md. 8/1-2",
+   "paragraphs": [
+    {
+     "number": 1,
+     "text": "Her türlü atık ve artığı, çevreye zarar verecek şekilde, ilgili yönetmeliklerde belirlenen standartlara ve yöntemlere aykırı olarak doğrudan ve dolaylı biçimde alıcı ortama vermek, depolamak, taşımak, uzaklaştırmak ve benzeri faaliyetlerde bulunmak yasaktır."
+    },
+    {
+     "number": 2,
+     "text": "Kirlenme ihtimalinin bulunduğu durumlarda ilgililer kirlenmeyi önlemekle; kirlenmenin meydana geldiği hallerde kirleten, kirlenmeyi durdurmak, kirlenmenin etkilerini gidermek veya azaltmak için gerekli tedbirleri almakla yükümlüdürler."
+    }
+   ],
+   "text": "Her türlü atık ve artığı, çevreye zarar verecek şekilde, ilgili yönetmeliklerde belirlenen standartlara ve yöntemlere aykırı olarak doğrudan ve dolaylı biçimde alıcı ortama vermek, depolamak, taşımak, uzaklaştırmak ve benzeri faaliyetlerde bulunmak yasaktır.\nKirlenme ihtimalinin bulunduğu durumlarda ilgililer kirlenmeyi önlemekle; kirlenmenin meydana geldiği hallerde kirleten, kirlenmeyi durdurmak, kirlenmenin etkilerini gidermek veya azaltmak için gerekli tedbirleri almakla yükümlüdürler.",
+   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=2872&MevzuatTur=1&MevzuatTertip=5"
+  },
+  {
+   "doc_id": "2872",
+   "article": "11",
+   "key": "2872:11",
+   "law": "2872 sayılı Çevre Kanunu",
+   "title": "İzin alma, arıtma ve bertaraf etme yükümlülüğü",
+   "heading": "2872 sayılı Çevre Kanunu › ÜÇÜNCÜ BÖLÜM – Çevre Korunmasına İlişkin Önlemler ve Yasaklar › Madde 11 – İzin alma, arıtma ve bertaraf etme yükümlülüğü",
+   "citation": "2872 sayılı Kanun md. 11/1-22",
+   "paragraphs": [
+    {
+     "number": 1,
+     "text": "(Değişik: 26/4/2006-5491/8 md.) Üretim, tüketim ve hizmet faaliyetleri sonucunda oluşan atıklarını alıcı ortamlara doğrudan veya dolaylı vermeleri uygun görülmeyen tesis ve işletmeler ile yerleşim birimleri atıklarını yönetmeliklerde belirlenen standart ve yöntemlere uygun olarak arıtmak ve bertaraf etmekle veya ettirmekle ve öngörülen izinleri almakla yükümlüdürler."
+    },
+    {
+     "number": 2,
+     "text": "Birinci fıkrada belirtilen yükümlülüğü bulunan tesis ve işletmeler ile yerleşim birimlerine;\n1) Yapı ruhsatı aşamasında bu yükümlülüğünü yerine getireceğini gösterir proje ve belgeleri ilgili kuruma sunmadıkça yapı ruhsatı verilmez.\n2) İnşaatı bitmiş olanlardan, bu yükümlülüğü yerine getirmeyenlere işletme ruhsatı ve/veya yapı kullanma izin belgesi verilmez.14\n3) Yapı ruhsatına, yapı kullanma izni veya işletme ruhsatını haiz olmakla birlikte arıtma ve bertaraf yükümlülüklerini yerine getirmemeleri halinde, verilmiş yapı kullanma izni veya işletme izni iptal edilir.14"
+    },
+    {
+     "number": 3,
+     "text": "Faaliyetlerinde değişiklik yapmayı ve/veya tesislerini büyütmeyi plânlayan gerçek ve tüzel kişiler yönetmelikle belirlenen usûl ve esaslar çerçevesinde atıklarını arıtma veya bertaraf etme yükümlülüğünü yerine getirmek zorundadırlar."
+    },
+    {
+     "number": 4,
+     "text": "Atıksuları toplayan kanalizasyon sistemi ile atıksuların arıtıldığı ve arıtılmış atıksuların bertarafının sağlandığı atıksu altyapı sistemlerinin kurulması, bakımı, onarımı, ıslahı ve işletilmesinden; büyükşehirlerde 20/11/1981 tarihli ve 2560 sayılı İstanbul Su ve Kanalizasyon İdaresi Genel Müdürlüğü Kuruluş ve Görevleri Hakkında Kanunla belirlenen kuruluşlar, belediye ve mücavir alan sınırları içinde belediyeler, bunların dışında iskâna konu her türlü kullanım alanında valiliğin denetiminde bu alanları kullananlar sorumludur."
+    },
+    {
+     "number": 5,
+     "text": "Serbest ve/veya endüstri bölgelerinde bölge müdürlükleri, kültür ve turizm koruma ve gelişme bölgelerinde, turizm merkezlerinde Kültür ve Turizm Bakanlığı veya yetkili kıldığı birimler, organize sanayi bölgelerinde organize sanayi bölgesi yönetimi, küçük sanayi sitelerinde kooperatif başkanlıkları, atıksu altyapı yönetimlerince kurulan kooperatiflerde kooperatif yönetimleri, mevcut yerleşim alanlarından kopuk olarak münferit yapılmış tatil köyü, tatil sitesi, turizm tesis alanları vb. kullanım alanlarında ise site yönetimleri veya tesis işletmecileri atıksu altyapı sistemlerinin kurulması, bakımı, onarımı ve işletilmesinden sorumludurlar."
+    },
+    {
+     "number": 6,
+     "text": "Atıksu altyapı sistemlerini kullanan ve/veya kullanacaklar, bağlantı sistemlerinin olup olmadığına bakılmaksızın, arıtma sistemlerinden sorumlu yönetimlerin yapacağı her türlü yatırım, işletme, bakım, onarım, ıslah ve temizleme harcamalarının tamamına kirlilik yükü ve atıksu miktarı oranında katılmak zorundadırlar. Bu hizmetlerden yararlananlardan, belediye meclisince ve bu maddede sorumluluk verilen diğer idarelerce belirlenecek tarifeye göre atıksu toplama, arıtma ve bertaraf ücreti alınır. Bu fıkra uyarınca tahsil edilen ücretler, atıksu ile ilgili hizmetler dışında kullanılamaz."
+    },
+    {
+     "number": 7,
+     "text": "Atıksu toplama havzasının birden fazla belediye veya kurumun yetki sahasında olması halinde; atıksu arıtma tesisini işleten kurum, atıksu ile ilgili yatırım ve harcama giderlerini kirletenlerden kirlilik yükü ve atıksu miktarı nispetinde tahsil eder."
+    },
+    {
+     "number": 8,
+     "text": "Atık üreticileri uygun metot ve teknolojiler ile atıklarını en az düzeye düşürecek tedbirleri almak zorundadırlar. (Ek cümleler:24/12/2020-7261/13 md.) Atık üreticileri, atıklarının yönetimini atık yönetim sorumlusu olarak yetki verilmiş firmalar aracılığıyla da yerine getirebilirler. Ancak, Bakanlıkça nitelikleri belirlenen atık üreticilerinin atıklarının yönetimini atık yönetim sorumlusu firmalar aracılığıyla yerine getirmeleri zorunludur. Atık üreticilerinin sorumlulukları ile atık yönetim sorumlusu firmaların yetkilendirilmesine ve yükümlülüklerine ilişkin usul ve esaslar Bakanlıkça çıkarılan yönetmelikle düzenlenir."
+    },
+    {
+     "number": 9,
+     "text": "(Değişik fıkra:24/12/2020-7261/13 md.) Atıkların üretiminin ve zararlarının önlenmesi veya azaltılması ile atıkların geri kazanılması ve geri kazanılabilen atıkların kaynağında ayrı toplanması esastır. Sıfır atık yönetim sistemini kurarak belge alanlar, türlerine göre kaynağında ayrı biriktirdikleri atıklarını, Bakanlıktan çevre lisansı almış atık işleme tesislerine geri kazanımı sağlanmak üzere verebilirler. Atık yönetim plânlarının hazırlanmasına ve sıfır atık yönetim sistemine ilişkin usul ve esaslar Bakanlıkça çıkarılan yönetmelikle belirlenir ve bu çerçevede sıfır atık yönetim sisteminin kurulması ve işletilmesi zorunludur."
+    },
+    {
+     "number": 10,
+     "text": "(Ek fıkra:24/12/2020-7261/13 md.) Atıkların, doğal kaynak ve hammadde kullanımının azaltılması ve geri kazanımın artırılması amacıyla kullanılması esastır. Atıkların veya atıklardan elde edilen geri dönüştürülmüş malzemelerin kullanımına yönelik düzenlemeler ile zorunlu kullanıma ilişkin esaslar Bakanlıkça çıkarılan yönetmelikle belirlenir. Geri kazanım imkânı olmayan atıklar, yönetmeliklerle belirlenen uygun yöntemlerle bertaraf edilir."
+    },
+    {
+     "number": 11,
+     "text": "Geri kazanım imkânı olmayan atıklar, yönetmeliklerle belirlenen uygun yöntemlerle bertaraf edilir."
+    },
+    {
+     "number": 12,
+     "text": "Büyükşehir belediyeleri ve belediyeler evsel katı atık bertaraf tesislerini kurmak, kurdurmak, işletmek veya işlettirmekle yükümlüdürler. Bu hizmetten yararlanan ve/veya yararlanacaklar, sorumlu yönetimlerin yapacağı yatırım, işletme, bakım, onarım ve ıslah harcamalarına katılmakla yükümlüdür. Bu hizmetten yararlananlardan, belediye meclisince belirlenecek tarifeye göre katı atık toplama, taşıma ve bertaraf ücreti alınır. Bu fıkra uyarınca tahsil edilen ücretler, katı atıkla ilgili hizmetler dışında kullanılamaz."
+    },
+    {
+     "number": 13,
+     "text": "Üretici, ithalatçı ve piyasaya sürenlerin sorumluluğu kapsamında yükümlülük getirilen üreticiler, ithalatçılar ve piyasaya sürenler, ürünlerinin faydalı kullanım ömrü sonucunda oluşan atıklarının toplanması, taşınması, geri kazanımı, geri dönüşümü ve bertaraf edilmelerine dair yükümlülüklerinin yerine getirilmesi ve bunlara yönelik gerekli harcamalarının karşılanması, eğitim faaliyetlerinin gerçekleştirilmesi amacıyla Bakanlığın koordinasyonunda bir araya gelerek tüzel kişiliği haiz birlikler oluştururlar. Bu kapsamda yükümlülük getirilen kurum ve kuruluşların sorumluluklarının bu birliklere devrine ilişkin usûl ve esaslar Bakanlıkça çıkarılacak yönetmeliklerle belirlenir."
+    },
+    {
+     "number": 14,
+     "text": "Tehlikeli atık üreticileri, yönetmelikle belirlenecek esaslara göre atıklarını bertaraf etmek veya ettirmekle yükümlüdürler."
+    },
+    {
+     "number": 15,
+     "text": "Atık geri kazanım, geri dönüşüm ve bertaraf tesislerini kurmak ve işletmek isteyen gerçek ve/veya tüzel kişiler, yönetmelikle belirlenen esaslar doğrultusunda, ürün standardı, ürünlerinin satışa uygunluğu ve piyasadaki denetimi ile ilgili izni, ilgili kurumlardan almak kaydı ile Bakanlıktan lisans almakla yükümlüdür. (Ek cümleler:24/12/2020-7261/13 md.) Lisans almakla yükümlü gerçek ve/veya tüzel kişiler ile atık yönetim sorumlusu firmalardan alınacak teminatlar için yönetiminden sorumlu oldukları atıkların türü, miktarı ve bertaraf maliyeti temel alınır ve bu teminatlara ilişkin esaslar Bakanlıkça çıkarılan yönetmelikle belirlenir."
+    },
+    {
+     "number": 16,
+     "text": "Evsel atıklar hariç olmak üzere, atık taşıma ve/veya toplama işlerini yapan kurum veya kuruluşlar Bakanlıktan lisans almak zorundadır. Evsel atıkların taşıma ve toplama işlerini yapan kurum ve kuruluşlar Bakanlıkça kayıt altına alınır."
+    },
+    {
+     "number": 17,
+     "text": "Atıksu arıtımı, atık bertarafı ve atık geri kazanım tesisleri yapmak amacıyla belediyelerin hizmet birlikleri kurmaları halinde, bu hizmet birliklerine araştırma, etüt ve proje konularında Bakanlıkça teknik ve malî yardım yapılır. Tesis yapım projeleri ise bu Kanunun 18 inci maddesi çerçevesinde kredi veya yardım ile desteklenebilir. Kredi borcunun geri ödenmemesi durumunda 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun hükümlerine göre takip yapılır ve öncelikle 2380 sayılı Belediyelere ve İl Özel İdarelerine Genel Bütçe Vergi Gelirlerinden Pay Verilmesi Hakkında Kanunun ek 4 üncü maddesi hükümleri çerçevesinde ilgili belediyelerin İller Bankasındaki paylarından tahsil olunur."
+    },
+    {
+     "number": 18,
+     "text": "Arıtma ve bertaraf etme yükümlülüğüne tâbi tesis ve işletmeler ile yerleşim birimleri, bu yükümlülüğe istinaden kurulması zorunlu olan arıtma ve bertaraf sistemleri, atıksu arıtma ve ön arıtma sistemleri ile atıksu altyapı sistemlerinin kurulması, onarımı, ıslahı, işletilmesi ve harcamalara katkı paylarının belirlenmesi ile ilgili usûl ve esaslar Bakanlıkça yönetmeliklerle düzenlenir. Bu konuda diğer kanunlarla verilen yetkiler saklıdır."
+    },
+    {
+     "number": 19,
+     "text": "Bu Kanunun uygulanmasını sağlamak üzere alınması gereken izinler ve bu izinlerin tâbi olacağı usûl ve esaslar Bakanlıkça çıkarılacak yönetmeliklerle belirlenir."
+    },
+    {
+     "number": 20,
+     "text": "Faaliyetleri nedeniyle çevreye olumsuz etkileri olabilecek kurum, kuruluş ve işletmeler tarafından, faaliyetlerine ilişkin olası bir kaza durumunda, kazanın çevreye olumsuz etkilerini kontrol altına almak ve azaltmak üzere uygulanacak acil durum plânları hazırlanması zorunludur. Buna ilişkin usûl ve esaslar Bakanlıkça çıkarılacak yönetmelikle düzenlenir."
+    },
+    {
+     "number": 21,
+     "text": "Bu plânlar dikkate alınarak Bakanlığın koordinasyonunda ilgili kurum ve kuruluşlarca yerel, bölgesel ve ulusal acil durum plânları hazırlanır."
+    },
+    {
+     "number": 22,
+     "text": "Liman, tersane, gemi bakım-onarım, gemi söküm, marina gibi kıyı tesisleri; kendi tesislerinde ve gemi ve diğer deniz araçlarında oluşan petrollü, yağlı katı atıklar ve sintine, kirli balast, slaç, slop gibi sıvı atıklar ile evsel atıksu ve katı atıkların alınması, depolanması, taşınması ve bertarafı ile ilgili işlemleri ve tesisleri yapmak veya yaptırmakla yükümlüdürler. Buna ilişkin usûl ve esaslar Bakanlıkça çıkarılacak yönetmelikle belirlenir."
+    }
+   ],
+   "text": "(Değişik: 26/4/2006-5491/8 md.) Üretim, tüketim ve hizmet faaliyetleri sonucunda oluşan atıklarını alıcı ortamlara doğrudan veya dolaylı vermeleri uygun görülmeyen tesis ve işletmeler ile yerleşim birimleri atıklarını yönetmeliklerde belirlenen standart ve yöntemlere uygun olarak arıtmak ve bertaraf etmekle veya ettirmekle ve öngörülen izinleri almakla yükümlüdürler.\nBirinci fıkrada belirtilen yükümlülüğü bulunan tesis ve işletmeler ile yerleşim birimlerine;\n1) Yapı ruhsatı aşamasında bu yükümlülüğünü yerine getireceğini gösterir proje ve belgeleri ilgili kuruma sunmadıkça yapı ruhsatı verilmez.\n2) İnşaatı bitmiş olanlardan, bu yükümlülüğü yerine getirmeyenlere işletme ruhsatı ve/veya yapı kullanma izin belgesi verilmez.14\n3) Yapı ruhsatına, yapı kullanma izni veya işletme ruhsatını haiz olmakla birlikte arıtma ve bertaraf yükümlülüklerini yerine getirmemeleri halinde, verilmiş yapı kullanma izni veya işletme izni iptal edilir.14\nFaaliyetlerinde değişiklik yapmayı ve/veya tesislerini büyütmeyi plânlayan gerçek ve tüzel kişiler yönetmelikle belirlenen usûl ve esaslar çerçevesinde atıklarını arıtma veya bertaraf etme yükümlülüğünü yerine getirmek zorundadırlar.\nAtıksuları toplayan kanalizasyon sistemi ile atıksuların arıtıldığı ve arıtılmış atıksuların bertarafının sağlandığı atıksu altyapı sistemlerinin kurulması, bakımı, onarımı, ıslahı ve işletilmesinden; büyükşehirlerde 20/11/1981 tarihli ve 2560 sayılı İstanbul Su ve Kanalizasyon İdaresi Genel Müdürlüğü Kuruluş ve Görevleri Hakkında Kanunla belirlenen kuruluşlar, belediye ve mücavir alan sınırları içinde belediyeler, bunların dışında iskâna konu her türlü kullanım alanında valiliğin denetiminde bu alanları kullananlar sorumludur.\nSerbest ve/veya endüstri bölgelerinde bölge müdürlükleri, kültür ve turizm koruma ve gelişme bölgelerinde, turizm merkezlerinde Kültür ve Turizm Bakanlığı veya yetkili kıldığı birimler, organize sanayi bölgelerinde organize sanayi bölgesi yönetimi, küçük sanayi sitelerinde kooperatif başkanlıkları, atıksu altyapı yönetimlerince kurulan kooperatiflerde kooperatif yönetimleri, mevcut yerleşim alanlarından kopuk olarak münferit yapılmış tatil köyü, tatil sitesi, turizm tesis alanları vb. kullanım alanlarında ise site yönetimleri veya tesis işletmecileri atıksu altyapı sistemlerinin kurulması, bakımı, onarımı ve işletilmesinden sorumludurlar.\nAtıksu altyapı sistemlerini kullanan ve/veya kullanacaklar, bağlantı sistemlerinin olup olmadığına bakılmaksızın, arıtma sistemlerinden sorumlu yönetimlerin yapacağı her türlü yatırım, işletme, bakım, onarım, ıslah ve temizleme harcamalarının tamamına kirlilik yükü ve atıksu miktarı oranında katılmak zorundadırlar. Bu hizmetlerden yararlananlardan, belediye meclisince ve bu maddede sorumluluk verilen diğer idarelerce belirlenecek tarifeye göre atıksu toplama, arıtma ve bertaraf ücreti alınır. Bu fıkra uyarınca tahsil edilen ücretler, atıksu ile ilgili hizmetler dışında kullanılamaz.\nAtıksu toplama havzasının birden fazla belediye veya kurumun yetki sahasında olması halinde; atıksu arıtma tesisini işleten kurum, atıksu ile ilgili yatırım ve harcama giderlerini kirletenlerden kirlilik yükü ve atıksu miktarı nispetinde tahsil eder.\nAtık üreticileri uygun metot ve teknolojiler ile atıklarını en az düzeye düşürecek tedbirleri almak zorundadırlar. (Ek cümleler:24/12/2020-7261/13 md.) Atık üreticileri, atıklarının yönetimini atık yönetim sorumlusu olarak yetki verilmiş firmalar aracılığıyla da yerine getirebilirler. Ancak, Bakanlıkça nitelikleri belirlenen atık üreticilerinin atıklarının yönetimini atık yönetim sorumlusu firmalar aracılığıyla yerine getirmeleri zorunludur. Atık üreticilerinin sorumlulukları ile atık yönetim sorumlusu firmaların yetkilendirilmesine ve yükümlülüklerine ilişkin usul ve esaslar Bakanlıkça çıkarılan yönetmelikle düzenlenir.\n(Değişik fıkra:24/12/2020-7261/13 md.) Atıkların üretiminin ve zararlarının önlenmesi veya azaltılması ile atıkların geri kazanılması ve geri kazanılabilen atıkların kaynağında ayrı toplanması esastır. Sıfır atık yönetim sistemini kurarak belge alanlar, türlerine göre kaynağında ayrı biriktirdikleri atıklarını, Bakanlıktan çevre lisansı almış atık işleme tesislerine geri kazanımı sağlanmak üzere verebilirler. Atık yönetim plânlarının hazırlanmasına ve sıfır atık yönetim sistemine ilişkin usul ve esaslar Bakanlıkça çıkarılan yönetmelikle belirlenir ve bu çerçevede sıfır atık yönetim sisteminin kurulması ve işletilmesi zorunludur.\n(Ek fıkra:24/12/2020-7261/13 md.) Atıkların, doğal kaynak ve hammadde kullanımının azaltılması ve geri kazanımın artırılması amacıyla kullanılması esastır. Atıkların veya atıklardan elde edilen geri dönüştürülmüş malzemelerin kullanımına yönelik düzenlemeler ile zorunlu kullanıma ilişkin esaslar Bakanlıkça çıkarılan yönetmelikle belirlenir. Geri kazanım imkânı olmayan atıklar, yönetmeliklerle belirlenen uygun yöntemlerle bertaraf edilir.\nGeri kazanım imkânı olmayan atıklar, yönetmeliklerle belirlenen uygun yöntemlerle bertaraf edilir.\nBüyükşehir belediyeleri ve belediyeler evsel katı atık bertaraf tesislerini kurmak, kurdurmak, işletmek veya işlettirmekle yükümlüdürler. Bu hizmetten yararlanan ve/veya yararlanacaklar, sorumlu yönetimlerin yapacağı yatırım, işletme, bakım, onarım ve ıslah harcamalarına katılmakla yükümlüdür. Bu hizmetten yararlananlardan, belediye meclisince belirlenecek tarifeye göre katı atık toplama, taşıma ve bertaraf ücreti alınır. Bu fıkra uyarınca tahsil edilen ücretler, katı atıkla ilgili hizmetler dışında kullanılamaz.\nÜretici, ithalatçı ve piyasaya sürenlerin sorumluluğu kapsamında yükümlülük getirilen üreticiler, ithalatçılar ve piyasaya sürenler, ürünlerinin faydalı kullanım ömrü sonucunda oluşan atıklarının toplanması, taşınması, geri kazanımı, geri dönüşümü ve bertaraf edilmelerine dair yükümlülüklerinin yerine getirilmesi ve bunlara yönelik gerekli harcamalarının karşılanması, eğitim faaliyetlerinin gerçekleştirilmesi amacıyla Bakanlığın koordinasyonunda bir araya gelerek tüzel kişiliği haiz birlikler oluştururlar. Bu kapsamda yükümlülük getirilen kurum ve kuruluşların sorumluluklarının bu birliklere devrine ilişkin usûl ve esaslar Bakanlıkça çıkarılacak yönetmeliklerle belirlenir.\nTehlikeli atık üreticileri, yönetmelikle belirlenecek esaslara göre atıklarını bertaraf etmek veya ettirmekle yükümlüdürler.\nAtık geri kazanım, geri dönüşüm ve bertaraf tesislerini kurmak ve işletmek isteyen gerçek ve/veya tüzel kişiler, yönetmelikle belirlenen esaslar doğrultusunda, ürün standardı, ürünlerinin satışa uygunluğu ve piyasadaki denetimi ile ilgili izni, ilgili kurumlardan almak kaydı ile Bakanlıktan lisans almakla yükümlüdür. (Ek cümleler:24/12/2020-7261/13 md.) Lisans almakla yükümlü gerçek ve/veya tüzel kişiler ile atık yönetim sorumlusu firmalardan alınacak teminatlar için yönetiminden sorumlu oldukları atıkların türü, miktarı ve bertaraf maliyeti temel alınır ve bu teminatlara ilişkin esaslar Bakanlıkça çıkarılan yönetmelikle belirlenir.\nEvsel atıklar hariç olmak üzere, atık taşıma ve/veya toplama işlerini yapan kurum veya kuruluşlar Bakanlıktan lisans almak zorundadır. Evsel atıkların taşıma ve toplama işlerini yapan kurum ve kuruluşlar Bakanlıkça kayıt altına alınır.\nAtıksu arıtımı, atık bertarafı ve atık geri kazanım tesisleri yapmak amacıyla belediyelerin hizmet birlikleri kurmaları halinde, bu hizmet birliklerine araştırma, etüt ve proje konularında Bakanlıkça teknik ve malî yardım yapılır. Tesis yapım projeleri ise bu Kanunun 18 inci maddesi çerçevesinde kredi veya yardım ile desteklenebilir. Kredi borcunun geri ödenmemesi durumunda 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun hükümlerine göre takip yapılır ve öncelikle 2380 sayılı Belediyelere ve İl Özel İdarelerine Genel Bütçe Vergi Gelirlerinden Pay Verilmesi Hakkında Kanunun ek 4 üncü maddesi hükümleri çerçevesinde ilgili belediyelerin İller Bankasındaki paylarından tahsil olunur.\nArıtma ve bertaraf etme yükümlülüğüne tâbi tesis ve işletmeler ile yerleşim birimleri, bu yükümlülüğe istinaden kurulması zorunlu olan arıtma ve bertaraf sistemleri, atıksu arıtma ve ön arıtma sistemleri ile atıksu altyapı sistemlerinin kurulması, onarımı, ıslahı, işletilmesi ve harcamalara katkı paylarının belirlenmesi ile ilgili usûl ve esaslar Bakanlıkça yönetmeliklerle düzenlenir. Bu konuda diğer kanunlarla verilen yetkiler saklıdır.\nBu Kanunun uygulanmasını sağlamak üzere alınması gereken izinler ve bu izinlerin tâbi olacağı usûl ve esaslar Bakanlıkça çıkarılacak yönetmeliklerle belirlenir.\nFaaliyetleri nedeniyle çevreye olumsuz etkileri olabilecek kurum, kuruluş ve işletmeler tarafından, faaliyetlerine ilişkin olası bir kaza durumunda, kazanın çevreye olumsuz etkilerini kontrol altına almak ve azaltmak üzere uygulanacak acil durum plânları hazırlanması zorunludur. Buna ilişkin usûl ve esaslar Bakanlıkça çıkarılacak yönetmelikle düzenlenir.\nBu plânlar dikkate alınarak Bakanlığın koordinasyonunda ilgili kurum ve kuruluşlarca yerel, bölgesel ve ulusal acil durum plânları hazırlanır.\nLiman, tersane, gemi bakım-onarım, gemi söküm, marina gibi kıyı tesisleri; kendi tesislerinde ve gemi ve diğer deniz araçlarında oluşan petrollü, yağlı katı atıklar ve sintine, kirli balast, slaç, slop gibi sıvı atıklar ile evsel atıksu ve katı atıkların alınması, depolanması, taşınması ve bertarafı ile ilgili işlemleri ve tesisleri yapmak veya yaptırmakla yükümlüdürler. Buna ilişkin usûl ve esaslar Bakanlıkça çıkarılacak yönetmelikle belirlenir.",
+   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=2872&MevzuatTur=1&MevzuatTertip=5"
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+  "name": "Kaya Metal İşleme Ltd. Şti. (kurgusal)",
+  "sector": "Metal kesme, kaynak ve talaşlı imalat atölyesi",
+  "hazard_class": "çok tehlikeli",
+  "employees": 60,
+  "remote_employees": 0,
+  "shifts": ["08:00-16:00", "16:00-24:00"],
+  "personal_data": {
+    "processes": true,
+    "kinds": [
+      "çalışan özlük dosyaları",
+      "bordro ve banka hesap bilgileri",
+      "işe giriş ve periyodik muayene sağlık raporları",
+      "turnike giriş kartı kayıtları",
+      "atölye güvenlik kamerası kayıtları"
+    ],
+    "special_categories": ["sağlık verisi"],
+    "transfers_abroad": false,
+    "notes": "Bordro dış muhasebe bürosunda hazırlanıyor."
+  },
+  "waste": ["metal talaşı ve hurda", "kesme yağı ve atık madeni yağ", "boya ve solvent kutuları"],
+  "emissions": ["kaynak dumanı", "boya kabini emisyonu"],
+  "current_practices": [
+    "Bir OSGB ile anlaşma var; iş güvenliği uzmanı ayda bir gün geliyor.",
+    "İşyeri hekimi ve diğer sağlık personeli görevlendirilmemiş.",
+    "Risk değerlendirmesi Mart 2023'te yapıldı, o tarihten beri yenilenmedi.",
+    "Yazılı acil durum planı var; son tatbikat 2024'te yapıldı.",
+    "Çalışan temsilcisi seçilmedi.",
+    "İş sağlığı ve güvenliği kurulu yok.",
+    "Yeni başlayanlara işe giriş eğitimi veriliyor; periyodik eğitim kaydı tutulmuyor.",
+    "Engelli çalışan yok.",
+    "Fazla çalışma için çalışanlardan yazılı onay alınmıyor; yoğun aylarda haftada 55 saate çıkılıyor.",
+    "Yıllık izinler bordroda takip ediliyor.",
+    "Akşam vardiyası her hafta aynı ekip, vardiya rotasyonu yok.",
+    "KVKK aydınlatma metni hazırlanmadı.",
+    "VERBİS kaydı yok.",
+    "Atık yağ lisanslı bir firmaya veriliyor; tehlikeli atık beyanı ve kayıtları tutulmuyor."
+  ]
+}

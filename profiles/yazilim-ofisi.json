@@ -1,0 +1,37 @@
+{
+  "name": "Bulutkod Yazılım A.Ş. (kurgusal)",
+  "sector": "Yazılım geliştirme ve SaaS ürünü işletme",
+  "hazard_class": "az tehlikeli",
+  "employees": 25,
+  "remote_employees": 12,
+  "shifts": ["09:00-18:00"],
+  "personal_data": {
+    "processes": true,
+    "kinds": [
+      "çalışan özlük ve bordro bilgileri",
+      "iş başvurusu yapan adayların CV'leri",
+      "müşteri şirket yetkililerinin iletişim bilgileri",
+      "SaaS ürünündeki son kullanıcı verileri (ad, e-posta, IP adresi, kullanım kayıtları)",
+      "destek talepleri ve e-posta yazışmaları"
+    ],
+    "special_categories": ["çalışanların istirahat raporlarındaki sağlık verisi"],
+    "transfers_abroad": true,
+    "notes": "Uygulama AB'deki bir bulut sağlayıcıda barınıyor; e-posta ve destek araçları ABD merkezli hizmetler."
+  },
+  "waste": ["eski dizüstü bilgisayarlar ve diğer elektronik atıklar"],
+  "emissions": [],
+  "current_practices": [
+    "İSG hizmeti bir OSGB'den alınıyor.",
+    "Risk değerlendirmesi 2019'da yapıldı, yenilenmedi.",
+    "Acil durum planı yok.",
+    "Çalışan temsilcisi yok.",
+    "İSG eğitimleri yalnızca işe girişte veriliyor.",
+    "12 çalışan tam zamanlı uzaktan çalışıyor; yazılı uzaktan çalışma sözleşmesi yapılmadı.",
+    "Haftalık çalışma 45 saati geçmiyor; yıllık izinler İK yazılımında takip ediliyor.",
+    "Web sitesinde gizlilik politikası var; çalışanlar ve adaylar için aydınlatma metni yok.",
+    "Bulut sağlayıcı ve ABD'deki hizmetlerle standart sözleşme imzalanmadı, Kuruma bildirim yapılmadı.",
+    "Dizüstü bilgisayarlarda disk şifreleme var; erişim yetkileri düzenli gözden geçirilmiyor.",
+    "Veri ihlali müdahale planı ve ilgili kişi başvurularını yanıtlama süreci yok.",
+    "VERBİS kaydının yapılıp yapılmadığı bilinmiyor."
+  ]
+}

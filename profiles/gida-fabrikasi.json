@@ -1,0 +1,43 @@
+{
+  "name": "Anadolu Lezzet Gıda San. A.Ş. (kurgusal)",
+  "sector": "Süt ürünleri ve hazır gıda üretimi, organize sanayi bölgesinde",
+  "hazard_class": "tehlikeli",
+  "employees": 120,
+  "remote_employees": 0,
+  "shifts": ["06:00-14:00", "14:00-22:00", "22:00-06:00"],
+  "personal_data": {
+    "processes": true,
+    "kinds": [
+      "çalışan özlük ve bordro bilgileri",
+      "sağlık raporları ve portör muayene sonuçları",
+      "üretim alanı kamera kayıtları",
+      "tedarikçi ve bayi irtibat bilgileri"
+    ],
+    "special_categories": ["sağlık verisi"],
+    "transfers_abroad": false,
+    "notes": ""
+  },
+  "waste": [
+    "yıkama ve proses atıksuyu",
+    "plastik ve karton ambalaj atıkları",
+    "organik üretim artıkları",
+    "ön arıtma çamuru"
+  ],
+  "emissions": ["buhar kazanı baca gazı"],
+  "current_practices": [
+    "Tam zamanlı iş güvenliği uzmanı var; işyeri hekimi haftada iki gün geliyor.",
+    "Risk değerlendirmesi 2021'de yapıldı.",
+    "İSG kurulu kuruldu, son altı ayda toplanmadı.",
+    "Acil durum planı var; tatbikat yapılmadı.",
+    "Bir çalışan temsilcisi var.",
+    "Gıda hijyeni eğitimleri düzenli; İSG eğitimlerinin süreleri takip edilmiyor.",
+    "Üç engelli çalışan var.",
+    "Gece vardiyası (22:00-06:00) sabit bir ekiple çalışıyor; ekipler haftalık olarak değiştirilmiyor.",
+    "Fazla çalışma onayları yazılı alınıyor; yıllık toplam süre izlenmiyor.",
+    "Yıllık izinler insan kaynakları biriminde takip ediliyor.",
+    "Atıksu ön arıtmadan geçirilmeden OSB kanalına veriliyor.",
+    "Ambalaj atıkları diğer atıklarla karışık toplanıyor.",
+    "KVKK aydınlatma metni işe girişte imzalatılıyor; kamera kayıtları için ayrı bilgilendirme yok.",
+    "VERBİS kaydı var."
+  ]
+}

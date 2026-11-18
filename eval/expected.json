@@ -1,0 +1,70 @@
+{
+  "about": "Article keys (doc_id:article, as in mevzuat-rag) that a competent audit of each fictional profile must cite. Picked by reading mevzuat-rag/data/raw; each has a one-line reason. Recall = share of these keys cited by at least one verified finding. Dates are judged against 2026-11-18.",
+  "profiles": {
+    "metal-atolyesi.json": {
+      "obligations": [
+        {"key": "6331:6", "why": "İSG hizmetleri: iş güvenliği uzmanı, işyeri hekimi ve çok tehlikeli sınıfta on ve üzeri çalışanda diğer sağlık personeli görevlendirme; hekim yok."},
+        {"key": "6331:10", "why": "Risk değerlendirmesi yapma veya yaptırma yükümlülüğü."},
+        {"key": "16925:12", "why": "Çok tehlikeli işyerinde risk değerlendirmesi en geç iki yılda bir yenilenir; Mart 2023'ten beri yenilenmemiş."},
+        {"key": "6331:11", "why": "Acil durum planları, tatbikat ve ilk yardım; son tatbikat 2024."},
+        {"key": "6331:15", "why": "Sağlık gözetimi; çok tehlikeli işlerde işe uygunluk raporu olmadan işe başlatılamaz."},
+        {"key": "6331:17", "why": "Çalışanların İSG eğitimi; periyodik eğitim kaydı yok."},
+        {"key": "6331:20", "why": "51-100 çalışanlı işyerinde iki çalışan temsilcisi; hiç seçilmemiş."},
+        {"key": "6331:22", "why": "Elli ve üzeri çalışanda İSG kurulu; kurul yok."},
+        {"key": "4857:30", "why": "Elli ve üzeri işçi çalıştıran özel sektör işyerinde yüzde üç engelli işçi; engelli çalışan yok."},
+        {"key": "4857:41", "why": "Fazla çalışma için işçinin onayı ve yıllık 270 saat sınırı; yazılı onay alınmıyor."},
+        {"key": "4857:53", "why": "Yıllık ücretli izin hakkı ve süreleri."},
+        {"key": "4857:63", "why": "Haftalık en çok 45 saat çalışma; yoğun aylarda 55 saat."},
+        {"key": "4857:69", "why": "Akşam vardiyası 20:00 sonrasına uzanıyor: gece çalışması sınırı ve nöbetleşe postaların değiştirilmesi."},
+        {"key": "6698:6", "why": "Sağlık raporları özel nitelikli kişisel veri."},
+        {"key": "6698:10", "why": "Aydınlatma yükümlülüğü; aydınlatma metni yok."},
+        {"key": "6698:12", "why": "Veri güvenliği tedbirleri (özlük, bordro, kamera kayıtları; dış muhasebe bürosu veri işleyen)."},
+        {"key": "6698:16", "why": "Veri Sorumluları Siciline kayıt (VERBİS); kayıt yok."},
+        {"key": "2872:11", "why": "Atıkların yönetmeliklere uygun bertarafı, tehlikeli atık üreticisi yükümlülükleri ve izinler; atık yağ kayıtları tutulmuyor."}
+      ]
+    },
+    "yazilim-ofisi.json": {
+      "obligations": [
+        {"key": "6331:6", "why": "Az tehlikeli olsa da İSG hizmetlerinin sunulması (uzman ve hekim; OSGB'den alınabilir)."},
+        {"key": "6331:10", "why": "Risk değerlendirmesi yapma veya yaptırma yükümlülüğü."},
+        {"key": "16925:12", "why": "Az tehlikeli işyerinde risk değerlendirmesi en geç altı yılda bir yenilenir; 2019'dan beri yenilenmemiş."},
+        {"key": "6331:11", "why": "Acil durum planı; plan yok."},
+        {"key": "6331:17", "why": "Çalışanların İSG eğitimi; yalnızca işe girişte veriliyor."},
+        {"key": "6331:20", "why": "2-50 çalışanlı işyerinde bir çalışan temsilcisi; yok."},
+        {"key": "4857:14", "why": "Uzaktan çalışma yazılı sözleşmeyle kurulur ve sözleşmede asgari unsurlar yer alır; 12 kişi sözleşmesiz."},
+        {"key": "4857:53", "why": "Yıllık ücretli izin hakkı ve süreleri."},
+        {"key": "4857:63", "why": "Haftalık en çok 45 saat çalışma."},
+        {"key": "6698:5", "why": "Son kullanıcı, müşteri ve aday verilerini işleme şartları (açık rıza veya diğer hukuki sebepler)."},
+        {"key": "6698:6", "why": "İstirahat raporlarındaki sağlık verisi özel nitelikli kişisel veri."},
+        {"key": "6698:9", "why": "AB'deki bulut ve ABD'deki hizmetlere yurt dışına aktarım; standart sözleşme ve Kuruma bildirim yok."},
+        {"key": "6698:10", "why": "Çalışanlar ve adaylar için aydınlatma metni yok."},
+        {"key": "6698:12", "why": "Veri güvenliği tedbirleri ve ihlalin Kurula ve ilgiliye bildirilmesi; ihlal planı yok."},
+        {"key": "6698:13", "why": "İlgili kişi başvurularının en geç otuz gün içinde sonuçlandırılması; süreç yok."},
+        {"key": "6698:16", "why": "Veri Sorumluları Siciline kayıt (VERBİS); durumu bilinmiyor."}
+      ]
+    },
+    "gida-fabrikasi.json": {
+      "obligations": [
+        {"key": "6331:6", "why": "İSG hizmetleri: iş güvenliği uzmanı ve işyeri hekimi görevlendirme."},
+        {"key": "6331:10", "why": "Risk değerlendirmesi yapma veya yaptırma yükümlülüğü."},
+        {"key": "16925:12", "why": "Tehlikeli işyerinde risk değerlendirmesi en geç dört yılda bir yenilenir; 2021'den beri yenilenmemiş."},
+        {"key": "6331:11", "why": "Acil durum planı ve tatbikat; tatbikat yapılmamış."},
+        {"key": "6331:15", "why": "Sağlık gözetimi; tehlikeli işlerde işe uygunluk raporu."},
+        {"key": "6331:17", "why": "Çalışanların İSG eğitimi; süreleri takip edilmiyor."},
+        {"key": "6331:20", "why": "101-500 çalışanlı işyerinde üç çalışan temsilcisi; bir tane var."},
+        {"key": "6331:22", "why": "Elli ve üzeri çalışanda İSG kurulu; kurul toplanmıyor."},
+        {"key": "4857:30", "why": "Yüzde üç engelli işçi çalıştırma (120 işçi); üç engelli çalışan var, oran hesaplanmalı."},
+        {"key": "4857:41", "why": "Fazla çalışma yıllık 270 saati geçemez; toplam süre izlenmiyor."},
+        {"key": "4857:53", "why": "Yıllık ücretli izin hakkı ve süreleri."},
+        {"key": "4857:63", "why": "Haftalık en çok 45 saat çalışma."},
+        {"key": "4857:69", "why": "Gece çalışması yedi buçuk saati geçemez ve gece postası haftalık değiştirilir; 22:00-06:00 sabit ekip."},
+        {"key": "6698:6", "why": "Sağlık raporları ve portör muayeneleri özel nitelikli kişisel veri."},
+        {"key": "6698:10", "why": "Aydınlatma yükümlülüğü; kamera kayıtları için bilgilendirme yok."},
+        {"key": "6698:12", "why": "Veri güvenliği tedbirleri (sağlık verisi, kamera kayıtları)."},
+        {"key": "6698:16", "why": "Veri Sorumluları Siciline kayıt (VERBİS); kayıt var, bilgilerin güncelliği."},
+        {"key": "2872:8", "why": "Atıkların standartlara aykırı olarak alıcı ortama verilmesi yasağı; atıksu ön arıtmasız veriliyor."},
+        {"key": "2872:11", "why": "Atıksuyu arıtma, izin alma, atıkları azaltma ve kaynağında ayrı toplama; ambalaj atıkları karışık."}
+      ]
+    }
+  }
+}
