@@ -235,6 +235,12 @@ OTEL_EXPORTER_OTLP_ENDPOINT=http://localhost:4318 mevzuat-agent demo
 # http://localhost:16686 → service "mevzuat-agent"
 ```
 
+![Jaeger trace of a demo run: a planner task followed by sub-agent tasks running in parallel, with one failed record_finding call marked red](docs/images/trace.png)
+
+*The trace of `mevzuat-agent demo` in Jaeger. The model is scripted in the demo, so the durations are not real model
+latency; the structure is what a live run produces. The red mark is the verifier rejecting a finding whose quote did not
+match the law, which the agent then corrects.*
+
 A run is one trace: `agent.run` → `agent.task` (one per planner, sub-agent and reporter) → `chat <model>` and
 `execute_tool <name>`. Model spans carry `gen_ai.request.model`, `gen_ai.response.model`,
 `gen_ai.usage.input_tokens`, `gen_ai.usage.output_tokens`, cache token counts, finish reasons, retry events and
